@@ -1,0 +1,11 @@
+{
+    "Linear Regression": {
+        "MAE": 5.8691,
+        "RMSE": 7.2939
+    },
+    "XGBoost Regressor": {
+        "MAE": 4.5214,
+        "RMSE": 6.0969
+    },
+    "best_model": "XGBoost Regressor"
+}

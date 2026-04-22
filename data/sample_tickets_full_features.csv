@@ -1,0 +1,501 @@
+ticket_id,priority,category,subcategory,channel,assignment_group,location,impact,urgency,requester_seniority,shift,day_of_week,month,is_weekend,reopened_count,reassignment_count,has_knowledge_article,kb_article_views,user_wait_time_hours,ticket_age_hours,past_similar_avg_resolution_hours,number_of_related_incidents,assigned_agent_experience_months,backlog_queue_size,sla_target_hours,business_service_criticality,sentiment_score,description_length,attachment_count,resolution_time_hours
+TKT-10000,Medium,Password Reset,Expired Password,Email,DB Team,Pune,High,Medium,Manager,Evening,Thursday,12,0,0,0,1,3,4.53,6.9,0.6,1,10,32,16,High,0.04,102,3,17.39
+TKT-10001,Low,Database Incident,Deadlock,Email,DB Team,Mumbai,Medium,Low,L2 User,Night,Wednesday,9,0,0,1,0,0,0.99,3.03,20.28,1,37,17,24,High,0.14,152,1,28.95
+TKT-10002,Low,Security Incident,Malware,Phone,App Support,Hyderabad,High,Medium,L1 User,Evening,Monday,10,0,0,1,1,0,1.9,5.99,22.05,1,42,20,24,Medium,0.4,129,2,43.02
+TKT-10003,Medium,Security Incident,Endpoint Alert,Chat,IAM Team,Pune,Low,Medium,L2 User,Morning,Wednesday,10,0,0,0,0,0,3.38,4.09,20.04,0,36,30,16,Medium,-0.05,135,0,29.3
+TKT-10004,Critical,Network Issue,Connectivity,Portal,IAM Team,Mumbai,High,Medium,Manager,Evening,Saturday,12,1,0,0,1,4,0.1,6.8,8.83,0,1,24,4,High,-0.07,141,1,40.73
+TKT-10005,Medium,Server Incident,CPU,Portal,IAM Team,Pune,Low,Medium,L1 User,Evening,Saturday,2,1,2,1,0,1,2.1,1.09,11.45,2,43,43,16,Medium,0.25,85,0,32.13
+TKT-10006,Medium,Printer Issue,Paper Jam,Monitoring,Desktop Team,Bengaluru,Medium,Low,L1 User,Evening,Wednesday,11,0,1,0,1,6,2.73,8.45,4.25,0,10,16,16,Medium,-0.19,186,0,22.75
+TKT-10007,Medium,Server Incident,OS,Email,Desktop Team,Pune,Low,High,L1 User,Night,Tuesday,1,0,1,3,1,3,4.85,6.16,13.56,0,35,39,16,Medium,-0.33,64,0,40.92
+TKT-10008,Low,Application Outage,Backend,Email,App Support,Hyderabad,Medium,High,Manager,Night,Thursday,4,0,0,0,0,0,3.66,0.4,16.83,2,6,15,24,High,0.42,67,0,36.55
+TKT-10009,Medium,Printer Issue,Offline,Portal,Desktop Team,Delhi,Medium,High,L1 User,Evening,Tuesday,12,0,0,0,1,8,5.88,2.94,4.99,1,17,27,16,Low,-0.16,104,0,22.13
+TKT-10010,Critical,Security Incident,Phishing,Portal,Messaging Team,Delhi,Medium,Medium,L2 User,Night,Tuesday,6,0,0,0,1,6,7.73,1.99,18.71,0,59,14,4,Low,0.12,163,0,57.97
+TKT-10011,Low,VPN Issue,Client Error,Email,IAM Team,Chennai,Low,Low,L2 User,Morning,Saturday,8,1,0,3,1,3,2.32,11.78,12.01,1,14,12,24,High,0.19,166,0,24.82
+TKT-10012,Critical,Security Incident,Phishing,Chat,Security Team,Pune,High,High,L1 User,Evening,Wednesday,10,0,1,1,1,3,3.03,4.38,13.85,1,59,8,4,Medium,-0.26,136,1,111.8
+TKT-10013,Critical,Security Incident,Phishing,Chat,Security Team,Delhi,Medium,Medium,L2 User,Night,Thursday,11,0,0,0,1,0,3.91,4.93,24.1,0,60,31,4,Critical,-0.17,75,2,64.64
+TKT-10014,High,VPN Issue,Connection Fail,Chat,DB Team,Bengaluru,High,Low,L2 User,Morning,Monday,2,0,0,1,1,3,3.25,10.35,0.6,4,38,8,8,Low,-0.02,186,1,28.23
+TKT-10015,Critical,Database Incident,Storage,Portal,Desktop Team,Pune,High,Low,L1 User,Morning,Monday,4,0,0,0,1,1,1.02,6.11,20.96,0,51,32,4,Critical,0.04,268,1,54.45
+TKT-10016,High,VPN Issue,Client Error,Monitoring,Messaging Team,Chennai,Low,Medium,L1 User,Morning,Monday,4,0,2,2,0,0,2.6,4.08,8.11,0,30,31,8,Critical,0.04,101,0,28.98
+TKT-10017,Critical,Security Incident,Malware,Email,App Support,Bengaluru,Medium,Low,L2 User,Night,Sunday,1,1,1,0,1,2,2.86,8.77,24.65,0,14,37,4,High,-0.44,107,1,51.63
+TKT-10018,High,Access Issue,Account Locked,Email,Desktop Team,Bengaluru,High,Medium,L1 User,Night,Thursday,8,0,0,0,0,0,1.32,6.78,3.34,1,34,37,8,Medium,-0.67,198,1,27.75
+TKT-10019,Medium,Password Reset,Forgot Password,Email,App Support,Delhi,Medium,Medium,L1 User,Morning,Friday,2,0,0,1,1,1,0.1,0.4,0.6,0,22,43,16,Medium,-0.24,159,1,11.76
+TKT-10020,Medium,Server Incident,OS,Portal,Infra Team,Pune,High,Medium,L1 User,Evening,Saturday,8,1,2,3,1,2,1.1,6.79,12.02,1,39,30,16,High,0.23,124,0,49.06
+TKT-10021,High,Database Incident,Deadlock,Monitoring,Desktop Team,Chennai,Low,High,L1 User,Evening,Friday,5,0,0,4,1,3,1.49,6.9,12.54,1,29,23,8,Medium,-0.03,176,0,49.21
+TKT-10022,Medium,Printer Issue,Driver,Email,Security Team,Pune,High,High,L1 User,Morning,Saturday,6,1,0,1,0,0,1.69,6.86,0.6,0,18,35,16,Medium,-0.18,47,2,30.76
+TKT-10023,High,Email Issue,Mailbox Full,Portal,Infra Team,Mumbai,High,Low,L1 User,Night,Wednesday,7,0,1,3,1,2,1.14,2.4,0.64,1,18,15,8,Medium,-0.03,142,0,25.32
+TKT-10024,Low,Hardware Issue,Peripheral,Portal,App Support,Bengaluru,High,Medium,L1 User,Morning,Tuesday,8,0,0,4,1,5,2.05,6.59,3.57,5,22,13,24,Low,0.8,75,1,35.75
+TKT-10025,Critical,VPN Issue,Authentication,Phone,Security Team,Pune,Low,Medium,L1 User,Morning,Thursday,5,0,0,4,1,0,3.43,3.77,10.96,1,16,29,4,High,0.01,47,0,27.1
+TKT-10026,High,Printer Issue,Offline,Phone,Infra Team,Chennai,High,High,L1 User,Morning,Monday,10,0,1,0,1,1,3.35,3.9,4.56,2,9,1,8,Medium,0.74,117,1,34.9
+TKT-10027,Critical,Password Reset,Expired Password,Portal,Desktop Team,Chennai,Low,Low,Manager,Night,Friday,9,0,0,0,1,0,2.8,4.33,7.67,0,58,12,4,Medium,-0.04,92,1,13.27
+TKT-10028,Critical,VPN Issue,Authentication,Portal,Network Team,Chennai,High,Medium,L1 User,Morning,Sunday,11,1,0,2,1,3,1.22,1.55,9.43,0,70,28,4,High,-0.21,184,0,36.91
+TKT-10029,High,Server Incident,OS,Email,Infra Team,Hyderabad,High,High,L1 User,Evening,Wednesday,7,0,0,0,0,0,1.01,3.15,6.88,0,11,21,8,Medium,-0.24,83,0,65.77
+TKT-10030,Low,Application Outage,Frontend,Portal,Infra Team,Bengaluru,Low,Medium,L1 User,Night,Tuesday,1,0,0,1,0,1,1.87,2.43,16.66,0,1,9,24,High,0.61,155,2,25.94
+TKT-10031,High,VPN Issue,Client Error,Email,Network Team,Bengaluru,Low,Low,L1 User,Morning,Saturday,12,1,0,1,0,2,0.66,0.4,6.85,3,60,29,8,High,-0.46,140,2,18.21
+TKT-10032,Critical,Printer Issue,Offline,Portal,Messaging Team,Pune,Medium,High,L2 User,Morning,Thursday,10,0,0,0,0,0,2.65,3.83,1.52,2,59,37,4,Critical,0.32,140,0,30.22
+TKT-10033,Medium,Access Issue,Account Locked,Email,App Support,Pune,High,Low,L2 User,Morning,Friday,12,0,2,1,1,2,1.16,1.75,5.79,2,1,22,16,High,0.47,196,0,22.21
+TKT-10034,Medium,Software Issue,License Error,Chat,Messaging Team,Hyderabad,Medium,Medium,VIP,Morning,Sunday,10,1,0,2,1,1,1.37,6.43,7.59,2,32,12,16,Low,0.6,76,0,22.42
+TKT-10035,Medium,Server Incident,OS,Phone,Security Team,Pune,Medium,Medium,L2 User,Morning,Saturday,10,1,1,2,0,3,5.81,4.49,21.67,0,59,23,16,Medium,0.23,314,1,40.95
+TKT-10036,Critical,Access Issue,Account Locked,Portal,Messaging Team,Chennai,Medium,Low,L1 User,Morning,Wednesday,5,0,0,4,0,0,2.39,5.75,1.57,0,3,19,4,Medium,-0.17,155,0,25.45
+TKT-10037,Medium,Software Issue,Installation,Portal,Infra Team,Hyderabad,Low,Low,Manager,Night,Monday,10,0,3,4,0,1,4.74,4.21,0.6,3,13,18,16,Low,0.11,122,2,31.88
+TKT-10038,Medium,Email Issue,Outlook,Phone,Infra Team,Bengaluru,Medium,Medium,L1 User,Night,Wednesday,10,0,2,0,0,0,1.15,6.69,6.94,0,45,35,16,Critical,-0.24,169,0,23.19
+TKT-10039,Critical,Hardware Issue,Desktop,Chat,App Support,Hyderabad,High,High,L2 User,Evening,Saturday,6,1,0,0,1,5,5.47,6.43,14.06,0,26,33,4,Low,-0.08,188,1,75.81
+TKT-10040,Medium,Printer Issue,Driver,Monitoring,Network Team,Mumbai,Low,High,L1 User,Morning,Saturday,9,1,0,0,0,0,6.54,5.49,7.43,0,30,13,16,High,0.09,64,0,19.88
+TKT-10041,Low,Network Issue,Connectivity,Portal,Network Team,Bengaluru,Low,Medium,L1 User,Evening,Saturday,12,1,1,1,1,3,0.1,6.19,10.57,3,39,9,24,Critical,-0.01,113,0,24.65
+TKT-10042,High,Database Incident,Connection,Phone,Desktop Team,Pune,Medium,Medium,Manager,Morning,Tuesday,7,0,0,0,1,3,3.11,7.51,16.69,2,34,11,8,Low,-0.33,48,0,43.04
+TKT-10043,Medium,Software Issue,Installation,Chat,App Support,Delhi,Low,Low,L1 User,Evening,Thursday,11,0,2,1,0,0,4.38,9.06,9.71,2,36,18,16,Critical,0.45,109,2,30.38
+TKT-10044,Medium,Hardware Issue,Peripheral,Portal,Desktop Team,Mumbai,Medium,Medium,Manager,Night,Wednesday,3,0,3,2,1,3,6.9,1.37,17.15,2,35,25,16,High,0.05,219,2,43.66
+TKT-10045,Low,Email Issue,Mailbox Full,Monitoring,App Support,Hyderabad,Low,High,Manager,Morning,Monday,2,0,3,0,0,3,7.56,3.74,10.02,0,25,28,24,Medium,0.14,117,0,25.16
+TKT-10046,Medium,Email Issue,Mailbox Full,Phone,App Support,Mumbai,Medium,Medium,VIP,Night,Monday,8,0,0,2,1,5,4.53,7.34,7.09,2,8,31,16,High,-0.18,211,0,29.16
+TKT-10047,Medium,Database Incident,Deadlock,Monitoring,DB Team,Delhi,High,Low,L1 User,Evening,Tuesday,2,0,0,0,1,2,2.17,4.69,24.2,0,23,3,16,High,0.01,102,0,36.15
+TKT-10048,Medium,Email Issue,Outlook,Phone,Infra Team,Mumbai,High,Medium,L1 User,Morning,Friday,6,0,1,0,0,0,4.33,8.59,5.64,5,32,18,16,Medium,0.14,140,3,27.34
+TKT-10049,Low,VPN Issue,Authentication,Phone,App Support,Bengaluru,Medium,Low,L2 User,Night,Wednesday,7,0,0,0,1,0,2.29,2.51,6.2,3,14,25,24,Medium,0.25,67,1,15.56
+TKT-10050,Low,Application Outage,Backend,Chat,IAM Team,Mumbai,Low,High,Manager,Evening,Saturday,3,1,2,0,0,4,0.29,2.72,22.2,0,4,19,24,Low,0.06,104,0,33.56
+TKT-10051,Medium,Software Issue,App Crash,Email,IAM Team,Mumbai,Low,Medium,Manager,Morning,Saturday,11,1,0,1,0,3,2.42,9.37,10.44,5,11,29,16,Medium,-0.1,170,2,29.46
+TKT-10052,Medium,Security Incident,Malware,Portal,Security Team,Mumbai,Medium,High,L2 User,Morning,Friday,5,0,0,0,1,0,5.53,3.91,23.66,2,20,5,16,Medium,-0.45,193,1,50.94
+TKT-10053,Medium,Hardware Issue,Desktop,Portal,Infra Team,Pune,Low,Medium,L1 User,Evening,Sunday,2,1,0,1,1,2,1.0,7.49,14.28,2,55,38,16,Medium,0.23,105,0,24.92
+TKT-10054,Medium,Printer Issue,Driver,Monitoring,Infra Team,Hyderabad,Low,Medium,L1 User,Morning,Thursday,6,0,0,3,1,4,2.81,4.18,4.62,1,32,32,16,Critical,-0.13,76,1,21.88
+TKT-10055,Low,Email Issue,Mailbox Full,Chat,Desktop Team,Pune,High,Medium,L2 User,Morning,Sunday,12,1,0,0,1,1,3.23,7.2,11.43,0,34,9,24,High,-0.17,109,0,17.3
+TKT-10056,Medium,Password Reset,AD Reset,Email,IAM Team,Pune,Medium,Low,L1 User,Morning,Thursday,3,0,0,2,1,3,3.68,13.63,0.6,1,35,28,16,Medium,-0.26,267,0,18.78
+TKT-10057,Critical,Email Issue,Outlook,Monitoring,Desktop Team,Delhi,Low,High,L1 User,Night,Sunday,2,1,0,3,1,2,1.82,8.25,0.6,0,21,27,4,Critical,0.32,208,1,26.41
+TKT-10058,High,Password Reset,AD Reset,Phone,Security Team,Hyderabad,High,Low,L2 User,Night,Tuesday,7,0,1,1,1,2,0.1,5.78,5.57,0,34,14,8,Critical,0.37,110,0,13.81
+TKT-10059,Low,Hardware Issue,Laptop,Monitoring,Security Team,Bengaluru,Medium,High,L1 User,Morning,Sunday,3,1,0,1,1,4,2.48,7.04,10.53,1,1,36,24,Medium,-0.2,262,0,36.56
+TKT-10060,High,Application Outage,Frontend,Portal,Network Team,Hyderabad,Medium,Low,L2 User,Morning,Saturday,8,1,1,0,1,1,0.94,0.59,17.83,1,20,1,8,Medium,0.24,103,0,29.93
+TKT-10061,High,Software Issue,Installation,Portal,App Support,Chennai,Low,High,L1 User,Morning,Saturday,11,1,0,2,1,2,6.64,5.77,15.25,2,45,16,8,Medium,0.01,194,0,30.59
+TKT-10062,Low,VPN Issue,Client Error,Email,Network Team,Chennai,Medium,Low,L2 User,Night,Saturday,8,1,0,4,0,3,3.31,7.19,6.9,2,41,15,24,Medium,-0.38,158,0,24.09
+TKT-10063,Medium,Network Issue,Connectivity,Portal,App Support,Hyderabad,Medium,Low,L2 User,Night,Tuesday,10,0,1,0,1,3,2.12,7.0,0.62,2,63,25,16,Low,0.29,189,0,17.29
+TKT-10064,Critical,Email Issue,Delivery,Monitoring,DB Team,Pune,Medium,Medium,L2 User,Night,Saturday,12,1,1,1,0,0,0.1,7.35,6.94,1,45,12,4,Low,-0.49,181,2,29.25
+TKT-10065,Critical,Database Incident,Connection,Portal,DB Team,Mumbai,Low,Medium,Manager,Morning,Sunday,8,1,0,0,0,0,1.45,4.4,13.18,2,14,31,4,High,-0.2,118,0,43.21
+TKT-10066,Low,Printer Issue,Driver,Portal,DB Team,Bengaluru,Low,High,L1 User,Morning,Saturday,6,1,1,0,1,0,2.55,8.59,0.6,0,49,22,24,High,-0.15,133,1,15.92
+TKT-10067,Low,Software Issue,License Error,Monitoring,App Support,Pune,Medium,Medium,L2 User,Night,Tuesday,8,0,0,3,0,0,2.4,8.9,13.43,0,22,37,24,Medium,0.17,128,2,31.43
+TKT-10068,Medium,Server Incident,CPU,Portal,Desktop Team,Delhi,Low,High,Manager,Morning,Tuesday,3,0,0,1,1,5,2.85,8.9,6.79,0,34,34,16,Medium,-0.19,148,0,32.72
+TKT-10069,High,Password Reset,Expired Password,Chat,Security Team,Delhi,Medium,High,Manager,Evening,Friday,9,0,0,0,1,2,4.61,4.96,0.6,4,50,29,8,High,-0.23,53,1,13.7
+TKT-10070,Critical,Access Issue,Role Access,Chat,Infra Team,Pune,High,Medium,VIP,Morning,Friday,6,0,2,0,1,2,0.1,5.91,5.58,2,1,33,4,High,-0.4,124,0,32.33
+TKT-10071,Medium,Hardware Issue,Laptop,Monitoring,Messaging Team,Mumbai,Low,Medium,L1 User,Night,Sunday,1,1,1,0,1,1,0.25,6.73,10.37,0,1,26,16,Critical,-0.07,147,1,27.79
+TKT-10072,Medium,Password Reset,Expired Password,Monitoring,Network Team,Delhi,Medium,Low,L1 User,Evening,Monday,10,0,3,3,1,1,3.59,1.48,4.87,0,16,43,16,Low,0.13,88,1,24.36
+TKT-10073,Critical,Access Issue,MFA,Phone,Infra Team,Chennai,Medium,Medium,L1 User,Evening,Monday,6,0,1,0,0,3,3.41,1.56,6.35,3,17,27,4,Medium,0.16,97,2,25.99
+TKT-10074,Medium,Printer Issue,Driver,Chat,Messaging Team,Bengaluru,Medium,Medium,L1 User,Evening,Friday,8,0,1,0,1,2,0.31,8.03,2.79,2,19,24,16,Medium,0.7,201,2,21.62
+TKT-10075,High,Printer Issue,Offline,Chat,Messaging Team,Mumbai,Medium,Low,Manager,Evening,Thursday,6,0,2,1,0,2,0.1,5.48,6.96,2,1,20,8,High,-0.2,109,0,27.76
+TKT-10076,High,Software Issue,Installation,Portal,Desktop Team,Hyderabad,Medium,High,L2 User,Evening,Thursday,11,0,3,0,0,0,2.81,4.11,11.33,5,36,21,8,Critical,0.12,207,0,45.2
+TKT-10077,Medium,Software Issue,License Error,Monitoring,Desktop Team,Pune,High,High,L1 User,Morning,Friday,10,0,0,1,1,2,5.16,2.8,6.94,0,43,9,16,Medium,-0.61,141,1,35.01
+TKT-10078,Low,Printer Issue,Driver,Email,Desktop Team,Bengaluru,Medium,Low,L2 User,Morning,Monday,1,0,0,1,1,0,5.04,8.57,7.01,0,24,30,24,Medium,0.18,187,1,19.6
+TKT-10079,Critical,Software Issue,License Error,Portal,Messaging Team,Mumbai,Medium,Medium,L1 User,Morning,Monday,5,0,1,0,1,3,0.59,6.1,3.54,2,46,16,4,High,-0.9,125,0,32.37
+TKT-10080,Low,Password Reset,AD Reset,Email,Network Team,Pune,High,High,L1 User,Night,Thursday,12,0,0,2,1,3,1.1,7.03,3.13,3,49,1,24,Medium,0.46,122,1,14.75
+TKT-10081,High,Database Incident,Deadlock,Portal,Infra Team,Delhi,Medium,Medium,L2 User,Morning,Sunday,12,1,0,1,1,5,0.1,10.31,17.88,3,15,15,8,Critical,-0.12,72,3,49.85
+TKT-10082,High,VPN Issue,Authentication,Portal,IAM Team,Mumbai,Low,Low,L1 User,Morning,Monday,10,0,0,2,1,0,1.98,3.74,7.08,1,23,21,8,High,0.02,153,0,18.36
+TKT-10083,Medium,Database Incident,Deadlock,Chat,Network Team,Hyderabad,Low,Low,L2 User,Morning,Wednesday,5,0,0,1,1,1,2.56,4.74,15.25,0,31,16,16,Medium,-0.38,161,2,25.77
+TKT-10084,High,Printer Issue,Offline,Chat,Messaging Team,Hyderabad,Low,High,VIP,Morning,Wednesday,12,0,0,0,0,2,2.33,2.17,10.16,0,5,41,8,Medium,-0.15,227,0,25.32
+TKT-10085,Medium,Access Issue,Role Access,Monitoring,IAM Team,Delhi,High,Medium,L2 User,Night,Tuesday,4,0,0,3,1,2,4.85,4.02,6.31,0,30,31,16,High,0.45,85,0,24.64
+TKT-10086,High,Network Issue,Connectivity,Monitoring,Desktop Team,Bengaluru,Medium,Medium,L1 User,Night,Thursday,7,0,0,1,0,6,3.16,7.25,6.27,1,17,13,8,Critical,0.45,155,0,30.0
+TKT-10087,High,Security Incident,Malware,Portal,App Support,Hyderabad,Low,High,L1 User,Morning,Wednesday,1,0,0,0,0,0,2.6,0.4,16.8,0,34,12,8,High,0.21,182,0,43.17
+TKT-10088,High,Printer Issue,Paper Jam,Monitoring,Desktop Team,Hyderabad,High,High,Manager,Night,Saturday,6,1,2,0,1,3,0.1,3.36,8.7,2,18,38,8,Critical,-0.43,151,0,41.94
+TKT-10089,Medium,Server Incident,CPU,Monitoring,Network Team,Hyderabad,Medium,Medium,Manager,Morning,Saturday,4,1,0,0,0,0,2.85,12.12,13.17,1,47,24,16,Critical,-0.03,157,2,37.81
+TKT-10090,Low,Printer Issue,Driver,Portal,Messaging Team,Bengaluru,High,Medium,L1 User,Evening,Wednesday,12,0,0,1,1,2,2.73,5.31,8.56,0,8,26,24,Low,0.22,95,1,21.08
+TKT-10091,Low,VPN Issue,Client Error,Monitoring,App Support,Hyderabad,High,Medium,Manager,Morning,Sunday,6,1,2,3,0,0,0.56,4.6,2.24,3,28,28,24,Low,0.31,119,0,31.83
+TKT-10092,Critical,VPN Issue,Client Error,Email,IAM Team,Delhi,Medium,High,L1 User,Evening,Thursday,4,0,0,0,0,0,0.1,4.96,6.55,1,13,18,4,High,-0.12,173,3,35.57
+TKT-10093,High,Password Reset,Forgot Password,Phone,Security Team,Pune,Low,Medium,L1 User,Morning,Thursday,12,0,0,2,1,1,0.1,5.78,0.6,2,13,13,8,Low,-0.1,171,2,17.05
+TKT-10094,Low,VPN Issue,Client Error,Email,Network Team,Mumbai,Low,Medium,Manager,Evening,Monday,2,0,0,4,1,0,4.2,6.98,4.33,2,14,23,24,High,-0.26,135,0,20.69
+TKT-10095,Medium,Application Outage,Backend,Chat,Network Team,Pune,Medium,Medium,VIP,Morning,Wednesday,11,0,0,0,0,1,2.11,0.4,15.41,0,8,30,16,Low,0.14,20,0,36.56
+TKT-10096,Medium,Password Reset,AD Reset,Monitoring,Messaging Team,Hyderabad,Medium,Medium,L1 User,Evening,Tuesday,2,0,0,1,0,1,4.55,9.11,0.6,2,44,49,16,High,-0.08,123,0,18.3
+TKT-10097,Medium,Database Incident,Storage,Portal,App Support,Bengaluru,Medium,High,VIP,Morning,Friday,7,0,0,1,1,3,3.16,4.64,19.42,0,23,28,16,Medium,0.5,140,0,47.92
+TKT-10098,High,Security Incident,Malware,Monitoring,DB Team,Bengaluru,Low,Medium,L1 User,Morning,Monday,3,0,1,4,0,2,4.02,9.94,19.33,0,24,32,8,Critical,-0.21,101,0,51.6
+TKT-10099,High,Server Incident,CPU,Monitoring,Messaging Team,Hyderabad,High,High,L2 User,Morning,Sunday,3,1,2,1,1,2,3.36,13.1,20.18,0,21,15,8,Critical,-0.54,126,1,81.33
+TKT-10100,High,Password Reset,Forgot Password,Chat,Security Team,Hyderabad,Low,Medium,Manager,Evening,Sunday,10,1,0,1,1,0,3.7,8.87,1.04,5,40,7,8,Medium,-0.46,76,0,17.27
+TKT-10101,Medium,Application Outage,Backend,Chat,Messaging Team,Hyderabad,Medium,Medium,L2 User,Evening,Monday,10,0,0,0,1,0,1.54,2.8,22.51,0,2,35,16,High,-0.16,105,0,31.95
+TKT-10102,Medium,Access Issue,Role Access,Email,Infra Team,Chennai,Medium,Low,L1 User,Night,Wednesday,3,0,0,0,0,0,2.68,4.77,0.65,0,1,14,16,Medium,0.45,132,2,17.45
+TKT-10103,Low,Printer Issue,Paper Jam,Email,Messaging Team,Pune,High,Medium,VIP,Night,Saturday,9,1,0,3,1,2,2.66,8.49,3.88,0,1,11,24,High,0.05,74,0,24.09
+TKT-10104,Medium,Network Issue,Switch,Monitoring,App Support,Chennai,Medium,Medium,Manager,Night,Sunday,2,1,0,1,1,4,2.0,10.95,4.92,2,27,22,16,Medium,0.14,186,0,26.86
+TKT-10105,Low,Access Issue,MFA,Chat,Security Team,Hyderabad,Low,Low,L2 User,Night,Wednesday,6,0,1,0,0,2,3.37,9.15,7.22,2,34,33,24,Medium,-0.11,233,1,24.55
+TKT-10106,Medium,Network Issue,Latency,Chat,IAM Team,Bengaluru,High,High,L2 User,Night,Sunday,8,1,2,0,1,6,3.73,5.29,6.7,0,18,35,16,Medium,0.19,148,1,40.13
+TKT-10107,Low,Database Incident,Storage,Monitoring,Security Team,Chennai,Medium,High,L2 User,Evening,Friday,5,0,0,0,1,0,3.4,0.46,17.62,3,1,27,24,Medium,-0.63,186,2,44.57
+TKT-10108,Critical,Application Outage,Backend,Monitoring,Security Team,Delhi,High,Low,L1 User,Evening,Wednesday,7,0,0,0,0,3,2.83,5.28,18.33,1,10,36,4,High,-0.5,193,1,60.23
+TKT-10109,Medium,Hardware Issue,Desktop,Phone,DB Team,Bengaluru,High,Medium,Manager,Night,Tuesday,8,0,1,2,1,5,3.02,0.4,15.63,0,53,23,16,Medium,0.51,90,2,38.0
+TKT-10110,Medium,Server Incident,Memory,Portal,IAM Team,Hyderabad,Medium,Medium,L1 User,Evening,Tuesday,5,0,0,2,1,1,1.27,10.11,15.74,1,25,37,16,Medium,-0.19,137,0,35.88
+TKT-10111,Critical,Network Issue,Switch,Email,Network Team,Mumbai,High,High,L1 User,Morning,Sunday,10,1,1,1,1,1,0.78,9.84,7.45,0,18,26,4,Critical,-0.52,35,2,56.26
+TKT-10112,Critical,Hardware Issue,Laptop,Chat,Messaging Team,Delhi,Low,Medium,L1 User,Morning,Wednesday,10,0,1,2,0,0,2.01,5.44,9.7,1,53,19,4,Medium,-0.23,160,1,37.96
+TKT-10113,High,Printer Issue,Offline,Portal,IAM Team,Chennai,Low,High,L1 User,Morning,Saturday,10,1,0,0,1,0,0.64,5.31,4.72,3,45,28,8,Medium,-0.01,92,0,18.96
+TKT-10114,Critical,Access Issue,Account Locked,Monitoring,IAM Team,Mumbai,Medium,Medium,L1 User,Evening,Tuesday,12,0,0,2,1,2,2.62,5.84,4.57,0,8,25,4,Medium,-0.76,149,1,25.25
+TKT-10115,Medium,Email Issue,Mailbox Full,Phone,Security Team,Hyderabad,High,Low,Manager,Evening,Thursday,12,0,0,1,1,7,5.01,2.94,7.27,0,1,34,16,High,0.47,114,0,22.53
+TKT-10116,Low,VPN Issue,Authentication,Chat,IAM Team,Hyderabad,Medium,Low,Manager,Morning,Friday,6,0,0,4,1,1,4.1,3.87,4.07,2,59,32,24,Medium,0.44,171,1,21.0
+TKT-10117,Medium,VPN Issue,Connection Fail,Portal,Desktop Team,Pune,Low,High,L1 User,Morning,Wednesday,6,0,0,0,1,3,2.4,3.77,4.93,0,26,16,16,High,0.49,177,0,17.58
+TKT-10118,Low,Software Issue,License Error,Portal,Desktop Team,Pune,Medium,Low,Manager,Morning,Saturday,7,1,0,0,0,0,1.36,4.41,7.53,1,28,18,24,Low,0.37,181,0,16.5
+TKT-10119,Critical,Network Issue,Switch,Email,IAM Team,Delhi,Low,Low,L2 User,Evening,Thursday,12,0,0,4,0,0,3.39,5.18,9.94,0,49,24,4,High,0.23,171,2,27.08
+TKT-10120,Low,Server Incident,CPU,Portal,Infra Team,Hyderabad,Medium,Medium,L1 User,Night,Sunday,2,1,1,4,0,0,1.89,2.83,9.86,2,13,54,24,High,-0.34,168,1,39.91
+TKT-10121,Medium,Printer Issue,Driver,Portal,Infra Team,Pune,Low,Low,VIP,Morning,Monday,1,0,0,0,1,4,3.85,8.92,5.99,0,37,25,16,Critical,-0.02,95,0,17.58
+TKT-10122,Critical,Hardware Issue,Laptop,Email,App Support,Mumbai,High,High,L1 User,Evening,Wednesday,8,0,0,1,0,0,1.76,5.62,16.0,1,6,29,4,High,0.51,139,1,77.43
+TKT-10123,High,Database Incident,Storage,Email,IAM Team,Delhi,Low,Low,L1 User,Evening,Friday,7,0,1,0,1,3,0.1,4.57,15.39,5,49,34,8,High,-1.0,42,0,31.41
+TKT-10124,Low,Server Incident,CPU,Portal,Messaging Team,Hyderabad,Low,High,Manager,Evening,Thursday,11,0,1,3,0,2,1.97,0.4,7.55,1,37,25,24,Medium,0.78,70,0,30.51
+TKT-10125,Medium,Network Issue,Connectivity,Phone,IAM Team,Mumbai,Low,High,L1 User,Morning,Friday,8,0,0,3,1,3,1.09,5.12,5.86,0,26,39,16,High,0.19,67,0,26.34
+TKT-10126,Low,Software Issue,License Error,Portal,App Support,Bengaluru,Low,Medium,Manager,Morning,Monday,3,0,0,0,1,4,1.9,9.25,11.41,2,1,21,24,Medium,-0.59,198,0,24.9
+TKT-10127,High,Software Issue,Installation,Portal,IAM Team,Delhi,High,High,L1 User,Evening,Saturday,3,1,2,3,1,0,5.2,6.71,6.33,1,28,31,8,Low,-0.44,155,1,56.07
+TKT-10128,High,Email Issue,Mailbox Full,Portal,Desktop Team,Mumbai,Low,High,L2 User,Evening,Monday,4,0,0,0,1,3,1.83,6.96,6.83,0,53,33,8,Low,-0.47,135,1,18.62
+TKT-10129,Critical,Password Reset,AD Reset,Phone,Network Team,Pune,Low,Low,Manager,Morning,Monday,10,0,0,0,0,4,0.98,8.08,1.93,2,41,36,4,Low,-0.15,45,0,16.83
+TKT-10130,Medium,Network Issue,Latency,Monitoring,App Support,Chennai,Low,Low,VIP,Night,Sunday,4,1,1,1,1,4,1.09,10.98,4.03,5,16,44,16,Critical,-0.26,111,2,31.12
+TKT-10131,Medium,Database Incident,Storage,Portal,IAM Team,Mumbai,High,Low,L1 User,Morning,Sunday,3,1,1,0,0,0,2.22,3.03,13.63,2,31,30,16,Low,0.18,170,1,40.18
+TKT-10132,High,Security Incident,Phishing,Email,Security Team,Hyderabad,High,Medium,L1 User,Morning,Friday,1,0,1,2,1,2,7.96,4.82,20.89,0,34,32,8,High,0.47,153,2,71.31
+TKT-10133,High,VPN Issue,Client Error,Email,App Support,Bengaluru,Medium,Medium,L1 User,Morning,Monday,7,0,2,0,1,1,3.11,2.87,4.33,0,6,34,8,Medium,0.19,142,0,24.39
+TKT-10134,Medium,Email Issue,Outlook,Monitoring,Messaging Team,Bengaluru,Medium,Low,L1 User,Evening,Tuesday,2,0,0,1,0,0,0.1,1.23,2.12,2,6,22,16,Critical,-0.36,128,1,18.1
+TKT-10135,Medium,Email Issue,Outlook,Email,DB Team,Pune,Medium,Medium,L1 User,Morning,Monday,8,0,0,1,1,4,0.65,8.55,6.63,2,49,46,16,Medium,0.6,144,0,18.97
+TKT-10136,Critical,Password Reset,Expired Password,Monitoring,IAM Team,Bengaluru,Low,Low,L1 User,Morning,Tuesday,9,0,0,0,1,2,3.48,8.79,3.79,0,7,35,4,Low,-0.06,154,0,16.31
+TKT-10137,High,Password Reset,Expired Password,Monitoring,DB Team,Delhi,High,Medium,L1 User,Night,Thursday,7,0,0,0,1,1,1.89,5.82,0.6,1,57,19,8,Low,-1.0,137,1,13.72
+TKT-10138,High,Password Reset,Forgot Password,Email,Messaging Team,Delhi,Medium,Low,L1 User,Evening,Wednesday,1,0,0,1,1,1,4.85,3.28,4.73,1,47,19,8,High,-0.23,155,0,14.94
+TKT-10139,Critical,Email Issue,Delivery,Portal,IAM Team,Pune,Low,Medium,Manager,Evening,Wednesday,1,0,0,3,1,3,3.77,2.47,3.45,4,39,22,4,Low,0.23,187,0,22.85
+TKT-10140,Low,Application Outage,API,Chat,Security Team,Delhi,Low,Medium,Manager,Evening,Thursday,1,0,2,2,1,3,2.44,0.4,15.61,0,22,21,24,Medium,-0.28,50,1,31.31
+TKT-10141,Critical,Access Issue,Account Locked,Portal,DB Team,Chennai,Low,Medium,L2 User,Morning,Sunday,2,1,2,2,1,2,0.1,3.64,2.16,0,30,23,4,High,-0.07,88,0,20.68
+TKT-10142,Medium,Password Reset,Expired Password,Portal,Security Team,Delhi,Medium,High,L2 User,Evening,Friday,10,0,0,4,1,1,2.0,6.18,2.34,1,15,23,16,Medium,0.09,112,1,19.04
+TKT-10143,Critical,VPN Issue,Authentication,Chat,Desktop Team,Chennai,Medium,Medium,L2 User,Morning,Saturday,5,1,2,3,1,1,4.39,0.95,2.13,2,58,28,4,Medium,-0.69,137,2,31.95
+TKT-10144,High,Network Issue,Latency,Portal,App Support,Chennai,Medium,High,L1 User,Evening,Wednesday,11,0,0,2,1,8,3.18,6.64,9.84,4,42,7,8,Critical,-0.27,145,1,37.96
+TKT-10145,High,Access Issue,MFA,Email,Messaging Team,Pune,Medium,High,L2 User,Morning,Friday,5,0,0,2,1,1,2.43,0.76,6.46,2,40,38,8,High,-0.07,88,2,25.09
+TKT-10146,Low,Email Issue,Delivery,Portal,Security Team,Delhi,Low,Medium,L1 User,Night,Thursday,12,0,0,0,1,5,3.49,1.57,7.14,1,23,35,24,Medium,-0.07,188,3,19.77
+TKT-10147,Medium,Security Incident,Malware,Phone,DB Team,Delhi,High,Medium,L1 User,Morning,Tuesday,2,0,0,2,0,2,4.44,4.81,22.08,1,51,30,16,High,0.16,230,1,58.31
+TKT-10148,Medium,VPN Issue,Authentication,Email,DB Team,Chennai,High,Low,Manager,Night,Wednesday,12,0,0,0,0,0,3.68,3.32,6.64,0,1,14,16,Medium,0.23,67,1,21.19
+TKT-10149,High,Application Outage,Backend,Portal,Messaging Team,Hyderabad,Medium,Low,L2 User,Morning,Saturday,12,1,1,1,1,2,3.23,4.7,14.73,0,46,16,8,Medium,-0.41,74,2,32.79
+TKT-10150,Medium,Hardware Issue,Desktop,Monitoring,DB Team,Pune,Low,Low,L1 User,Evening,Tuesday,3,0,0,0,1,4,0.36,6.97,14.98,0,42,27,16,Medium,0.08,106,0,20.64
+TKT-10151,High,VPN Issue,Connection Fail,Email,Security Team,Chennai,Low,Medium,L1 User,Evening,Sunday,2,1,0,0,0,0,2.41,9.54,12.8,0,21,48,8,Low,-0.35,42,0,26.94
+TKT-10152,Critical,Server Incident,OS,Email,Desktop Team,Hyderabad,Medium,Medium,L1 User,Evening,Tuesday,8,0,0,0,0,0,0.1,8.09,19.17,0,34,21,4,High,-0.37,91,2,51.53
+TKT-10153,High,Printer Issue,Offline,Phone,Security Team,Chennai,High,High,Manager,Evening,Tuesday,10,0,0,3,1,5,2.93,1.46,0.6,2,26,17,8,Critical,-0.67,218,0,39.69
+TKT-10154,High,Software Issue,App Crash,Email,Desktop Team,Chennai,High,Medium,Manager,Evening,Monday,3,0,1,0,1,3,1.73,6.44,8.41,1,28,12,8,Medium,-0.1,166,2,39.34
+TKT-10155,Medium,Password Reset,Forgot Password,Email,Security Team,Chennai,Low,Low,L2 User,Morning,Tuesday,10,0,0,3,1,3,0.32,6.78,10.39,2,40,23,16,Critical,-0.36,210,2,20.19
+TKT-10156,Critical,Network Issue,Latency,Portal,Messaging Team,Pune,High,Low,L1 User,Morning,Monday,9,0,0,1,1,2,3.35,7.5,7.49,0,13,15,4,Low,0.01,165,1,32.97
+TKT-10157,High,Server Incident,Memory,Chat,Security Team,Hyderabad,Medium,Low,L1 User,Morning,Sunday,1,1,0,1,1,2,2.63,4.16,13.29,2,15,19,8,Medium,-0.42,46,0,36.52
+TKT-10158,Medium,Security Incident,Endpoint Alert,Phone,Network Team,Delhi,Low,Medium,Manager,Morning,Wednesday,1,0,0,1,1,2,0.21,6.69,13.75,0,41,27,16,Medium,0.08,204,0,31.66
+TKT-10159,High,Password Reset,Expired Password,Email,Network Team,Delhi,Low,Medium,L1 User,Night,Thursday,9,0,0,0,1,3,0.1,2.66,5.93,0,6,20,8,Low,0.47,112,0,13.72
+TKT-10160,High,Email Issue,Outlook,Email,Security Team,Pune,Medium,High,Manager,Night,Wednesday,12,0,0,1,1,3,4.27,0.4,2.09,1,26,28,8,Low,-0.26,111,0,25.3
+TKT-10161,Critical,Password Reset,Forgot Password,Chat,DB Team,Bengaluru,Medium,High,Manager,Morning,Thursday,6,0,0,1,1,3,2.92,2.12,0.6,0,24,16,4,High,-0.05,171,0,14.23
+TKT-10162,Medium,Server Incident,Memory,Portal,Messaging Team,Bengaluru,Medium,Low,L1 User,Evening,Wednesday,4,0,0,0,0,0,0.1,4.45,15.32,0,7,24,16,Medium,0.24,73,2,25.06
+TKT-10163,Medium,Password Reset,AD Reset,Email,IAM Team,Bengaluru,High,High,L1 User,Morning,Monday,5,0,0,0,0,1,0.48,6.46,0.6,0,19,38,16,Low,0.53,98,0,13.34
+TKT-10164,Low,Printer Issue,Offline,Portal,Infra Team,Bengaluru,Medium,Medium,L1 User,Morning,Monday,5,0,3,4,1,3,3.66,7.49,0.67,0,1,48,24,Medium,-0.27,82,0,34.4
+TKT-10165,Medium,Network Issue,Latency,Email,App Support,Chennai,Low,Medium,L2 User,Morning,Sunday,2,1,2,0,1,4,2.52,8.17,10.77,2,2,16,16,Medium,0.36,159,2,29.1
+TKT-10166,Medium,Database Incident,Connection,Portal,Infra Team,Mumbai,High,Medium,L2 User,Morning,Monday,8,0,0,2,1,5,0.1,5.33,17.86,4,70,23,16,Medium,0.11,29,2,50.88
+TKT-10167,Medium,Software Issue,Installation,Portal,Messaging Team,Hyderabad,High,High,L1 User,Night,Thursday,12,0,1,0,1,0,2.89,6.2,14.95,4,33,27,16,High,0.36,182,0,42.23
+TKT-10168,Medium,VPN Issue,Connection Fail,Portal,Infra Team,Chennai,Low,Medium,L2 User,Morning,Thursday,4,0,2,1,1,4,1.28,8.53,5.64,3,5,26,16,Medium,0.2,263,1,28.41
+TKT-10169,High,VPN Issue,Authentication,Monitoring,Desktop Team,Mumbai,Medium,Medium,L2 User,Evening,Friday,2,0,0,0,1,2,2.51,6.09,7.77,1,1,15,8,Medium,-0.38,174,2,26.83
+TKT-10170,Low,VPN Issue,Connection Fail,Phone,Security Team,Pune,Medium,Medium,L2 User,Evening,Monday,11,0,0,1,0,0,0.1,2.61,5.98,1,17,22,24,Medium,0.41,134,0,18.92
+TKT-10171,Medium,Security Incident,Endpoint Alert,Portal,Network Team,Chennai,Low,Medium,L2 User,Morning,Wednesday,6,0,0,1,0,0,3.25,3.03,19.74,2,1,21,16,Medium,0.04,217,3,36.06
+TKT-10172,Medium,Hardware Issue,Peripheral,Chat,Security Team,Pune,High,Medium,L2 User,Night,Tuesday,12,0,0,1,1,2,3.86,12.33,12.22,0,6,29,16,High,0.29,184,0,41.05
+TKT-10173,Critical,Printer Issue,Driver,Email,IAM Team,Bengaluru,Low,Low,L1 User,Evening,Monday,10,0,1,0,0,0,3.48,3.07,3.87,1,45,16,4,Low,-0.38,180,3,22.62
+TKT-10174,Low,VPN Issue,Connection Fail,Email,App Support,Pune,Low,Low,L2 User,Morning,Sunday,11,1,0,4,0,3,2.86,2.47,7.57,1,90,26,24,High,0.6,38,0,22.14
+TKT-10175,Critical,VPN Issue,Connection Fail,Monitoring,Desktop Team,Hyderabad,Low,Low,L1 User,Morning,Thursday,5,0,1,0,0,0,0.11,7.1,1.79,3,33,12,4,High,-0.18,167,2,25.49
+TKT-10176,Critical,Access Issue,Account Locked,Monitoring,DB Team,Bengaluru,Medium,High,L1 User,Morning,Sunday,3,1,0,2,0,0,6.74,5.41,5.35,0,21,16,4,Critical,0.2,185,0,30.05
+TKT-10177,High,Security Incident,Endpoint Alert,Chat,Messaging Team,Delhi,Medium,Medium,L2 User,Evening,Tuesday,7,0,3,0,0,0,4.1,8.87,18.8,1,33,29,8,Medium,-0.19,215,2,61.7
+TKT-10178,Medium,Access Issue,MFA,Chat,DB Team,Mumbai,High,Medium,L1 User,Evening,Wednesday,1,0,1,2,1,5,3.77,2.62,8.93,3,38,26,16,Low,0.07,175,0,24.43
+TKT-10179,Critical,Email Issue,Mailbox Full,Chat,Infra Team,Chennai,High,High,L1 User,Morning,Friday,10,0,0,3,1,1,4.27,0.4,8.91,0,21,26,4,Critical,-0.31,187,1,40.3
+TKT-10180,Medium,Database Incident,Deadlock,Email,Network Team,Delhi,Low,Medium,L1 User,Evening,Saturday,8,1,2,0,1,2,0.77,9.73,9.11,4,19,19,16,High,-0.15,102,1,37.2
+TKT-10181,Medium,Software Issue,Installation,Phone,Infra Team,Chennai,Medium,Low,Manager,Evening,Saturday,2,1,0,0,1,1,1.43,5.53,9.0,0,65,27,16,High,0.21,142,1,19.94
+TKT-10182,Low,Printer Issue,Offline,Email,IAM Team,Pune,Medium,Medium,L1 User,Evening,Tuesday,8,0,0,0,0,0,4.38,6.92,7.99,0,61,12,24,High,0.46,171,0,19.03
+TKT-10183,Critical,Hardware Issue,Laptop,Portal,Desktop Team,Mumbai,High,Low,L1 User,Evening,Saturday,5,1,1,4,1,4,2.14,2.06,12.31,1,9,16,4,Medium,-0.28,115,3,49.59
+TKT-10184,Low,Application Outage,Frontend,Portal,App Support,Bengaluru,Medium,High,L1 User,Evening,Monday,11,0,0,1,1,6,4.08,0.4,11.7,2,19,10,24,Critical,0.21,166,0,37.26
+TKT-10185,Medium,Security Incident,Phishing,Email,Messaging Team,Bengaluru,High,High,L1 User,Evening,Monday,4,0,1,2,0,0,0.67,1.7,19.83,1,15,39,16,High,0.54,110,0,71.08
+TKT-10186,Low,Printer Issue,Offline,Portal,IAM Team,Pune,Low,Medium,L1 User,Morning,Thursday,10,0,1,3,1,4,0.1,3.41,2.49,1,31,10,24,High,-0.42,137,0,20.15
+TKT-10187,Low,VPN Issue,Client Error,Email,DB Team,Chennai,Medium,Low,L1 User,Morning,Thursday,12,0,3,0,1,3,0.56,6.77,6.57,2,28,16,24,High,-0.37,162,1,29.85
+TKT-10188,Medium,Printer Issue,Offline,Chat,App Support,Delhi,High,Low,L1 User,Evening,Sunday,10,1,0,3,0,5,1.03,6.39,3.37,0,43,17,16,High,0.19,111,3,24.38
+TKT-10189,Medium,Email Issue,Outlook,Monitoring,DB Team,Delhi,High,Medium,L1 User,Evening,Monday,3,0,0,4,1,1,0.75,6.47,0.6,4,1,26,16,High,-0.42,199,0,31.66
+TKT-10190,Critical,Password Reset,Forgot Password,Portal,Security Team,Mumbai,Low,Medium,L1 User,Morning,Thursday,4,0,0,1,0,2,2.21,4.63,0.6,1,42,13,4,Low,-0.2,144,0,12.6
+TKT-10191,High,Email Issue,Outlook,Phone,Desktop Team,Hyderabad,Low,Medium,L1 User,Morning,Monday,3,0,0,0,0,0,3.74,8.67,5.95,1,10,29,8,Low,-1.0,208,2,24.01
+TKT-10192,Low,Printer Issue,Driver,Portal,Messaging Team,Bengaluru,Medium,High,L2 User,Morning,Friday,1,0,0,3,0,1,1.18,6.46,5.2,2,30,1,24,Low,0.32,164,1,27.45
+TKT-10193,Medium,Security Incident,Endpoint Alert,Monitoring,Security Team,Mumbai,Low,Medium,L1 User,Morning,Wednesday,9,0,1,0,1,3,4.82,4.61,21.64,5,55,6,16,Medium,0.04,186,0,37.08
+TKT-10194,Medium,VPN Issue,Connection Fail,Chat,App Support,Chennai,High,Low,L2 User,Morning,Saturday,11,1,0,1,0,1,2.29,6.07,2.8,0,7,19,16,Medium,0.8,116,0,20.78
+TKT-10195,Low,Password Reset,Expired Password,Phone,Desktop Team,Hyderabad,High,Medium,L1 User,Evening,Friday,1,0,0,2,0,2,1.24,2.4,0.6,3,11,12,24,Medium,-0.32,20,2,16.04
+TKT-10196,Critical,VPN Issue,Connection Fail,Chat,Network Team,Delhi,Low,High,Manager,Evening,Tuesday,7,0,0,1,1,4,3.27,4.16,7.01,0,12,24,4,Low,-0.48,50,0,28.02
+TKT-10197,Critical,Email Issue,Outlook,Monitoring,Desktop Team,Delhi,High,Medium,L1 User,Evening,Wednesday,11,0,1,1,0,1,4.88,6.65,7.8,0,8,40,4,High,-0.37,105,0,37.33
+TKT-10198,High,VPN Issue,Connection Fail,Portal,DB Team,Chennai,Medium,Medium,L2 User,Evening,Sunday,7,1,2,0,0,2,2.51,7.88,4.79,2,32,31,8,High,-0.0,120,0,32.61
+TKT-10199,Critical,Application Outage,Frontend,Phone,DB Team,Pune,Medium,Low,L1 User,Night,Sunday,9,1,0,0,0,0,1.86,6.24,20.95,1,8,27,4,High,-0.2,123,0,41.79
+TKT-10200,Low,Access Issue,Role Access,Portal,DB Team,Mumbai,Low,High,L1 User,Morning,Saturday,8,1,2,0,1,4,0.29,2.35,0.6,1,32,29,24,Medium,0.72,106,0,18.75
+TKT-10201,High,Security Incident,Endpoint Alert,Email,App Support,Delhi,Medium,Medium,L2 User,Morning,Friday,8,0,1,0,1,3,0.1,4.48,22.29,0,40,15,8,Medium,-0.18,141,1,50.97
+TKT-10202,Low,Server Incident,CPU,Chat,Desktop Team,Chennai,High,Medium,L1 User,Evening,Thursday,11,0,0,1,1,5,0.91,6.55,17.96,4,20,24,24,Medium,0.09,193,0,37.5
+TKT-10203,High,Server Incident,CPU,Chat,Network Team,Pune,Low,High,L1 User,Evening,Friday,10,0,0,2,1,4,0.1,4.09,12.65,5,17,31,8,High,-0.31,126,1,39.82
+TKT-10204,Low,Hardware Issue,Peripheral,Portal,Infra Team,Chennai,High,Low,L1 User,Morning,Friday,11,0,0,0,1,0,0.45,5.37,15.04,0,39,16,24,High,-0.01,128,2,21.56
+TKT-10205,Medium,Network Issue,Latency,Monitoring,Network Team,Bengaluru,Low,High,L1 User,Morning,Saturday,11,1,0,0,1,1,1.9,11.96,8.33,3,31,10,16,High,-0.26,115,0,26.89
+TKT-10206,Low,Email Issue,Mailbox Full,Email,Messaging Team,Delhi,Medium,High,L1 User,Evening,Friday,1,0,1,0,0,1,0.1,2.19,2.08,0,26,30,24,High,0.21,115,2,20.29
+TKT-10207,High,VPN Issue,Authentication,Portal,Infra Team,Mumbai,Medium,Medium,L1 User,Morning,Saturday,8,1,0,1,1,5,2.68,0.4,6.32,2,45,20,8,Medium,-0.08,67,3,24.76
+TKT-10208,Low,Security Incident,Malware,Portal,DB Team,Chennai,High,Low,L1 User,Night,Thursday,7,0,0,1,1,4,0.78,6.61,18.17,0,14,22,24,High,0.58,159,0,36.59
+TKT-10209,Medium,Network Issue,Switch,Portal,Desktop Team,Chennai,Medium,High,L1 User,Morning,Sunday,6,1,0,1,1,3,1.62,3.55,8.44,1,8,20,16,Medium,0.04,62,0,21.8
+TKT-10210,High,Access Issue,Role Access,Monitoring,Messaging Team,Hyderabad,Medium,High,L1 User,Morning,Sunday,7,1,1,1,0,1,3.0,4.02,6.9,1,26,18,8,Low,0.0,199,1,28.84
+TKT-10211,High,Network Issue,Latency,Chat,Messaging Team,Mumbai,Low,Medium,L1 User,Morning,Monday,7,0,2,4,0,2,0.21,1.27,13.86,0,20,14,8,High,-0.57,188,0,34.07
+TKT-10212,High,Hardware Issue,Desktop,Monitoring,Desktop Team,Mumbai,High,Medium,L2 User,Morning,Sunday,4,1,0,0,0,2,0.1,7.64,9.3,5,7,24,8,Medium,-0.02,40,0,49.44
+TKT-10213,Medium,Software Issue,App Crash,Monitoring,IAM Team,Delhi,Medium,Medium,L1 User,Morning,Tuesday,1,0,0,1,1,2,2.63,5.6,5.33,0,10,21,16,Medium,0.23,23,1,22.31
+TKT-10214,High,Database Incident,Deadlock,Portal,IAM Team,Hyderabad,High,High,Manager,Evening,Sunday,5,1,0,0,1,1,2.68,4.84,20.49,0,10,16,8,Medium,0.56,156,0,75.28
+TKT-10215,Low,Software Issue,License Error,Email,Network Team,Chennai,Low,Low,L1 User,Morning,Thursday,7,0,0,0,0,0,4.1,4.36,8.09,1,24,21,24,High,0.38,230,0,20.7
+TKT-10216,Medium,Hardware Issue,Laptop,Portal,App Support,Delhi,Low,Low,L2 User,Morning,Thursday,8,0,1,1,0,0,0.81,5.54,12.05,1,18,20,16,Low,0.26,108,0,24.15
+TKT-10217,Low,Application Outage,API,Monitoring,Desktop Team,Bengaluru,Low,High,VIP,Night,Friday,6,0,1,0,1,5,3.69,2.87,14.73,4,16,2,24,Medium,-0.42,228,1,33.91
+TKT-10218,High,Application Outage,API,Monitoring,Desktop Team,Chennai,Low,Medium,Manager,Evening,Tuesday,9,0,0,0,0,3,0.1,3.5,14.66,0,26,53,8,Low,-0.07,173,0,35.96
+TKT-10219,Medium,Hardware Issue,Desktop,Monitoring,Infra Team,Bengaluru,Medium,Low,L1 User,Morning,Saturday,5,1,1,0,0,1,1.64,2.69,7.84,0,23,9,16,Medium,-0.04,66,1,25.03
+TKT-10220,High,Database Incident,Deadlock,Email,Infra Team,Pune,Low,Medium,L2 User,Morning,Wednesday,11,0,1,2,1,5,3.2,5.65,17.04,2,22,32,8,High,-0.34,252,2,44.15
+TKT-10221,Low,Access Issue,MFA,Monitoring,IAM Team,Hyderabad,High,High,Manager,Night,Monday,6,0,0,4,0,2,3.08,2.87,3.66,2,58,38,24,Medium,-0.34,166,0,24.43
+TKT-10222,Low,Access Issue,Role Access,Monitoring,DB Team,Hyderabad,Low,Medium,L1 User,Night,Monday,7,0,0,0,0,2,1.39,7.27,1.69,0,30,19,24,High,0.79,56,0,13.34
+TKT-10223,Medium,Email Issue,Delivery,Email,DB Team,Mumbai,High,Medium,L1 User,Morning,Monday,9,0,0,0,1,5,1.17,5.37,7.17,2,14,15,16,Critical,0.52,223,0,23.68
+TKT-10224,High,Hardware Issue,Peripheral,Email,Network Team,Bengaluru,Low,High,L1 User,Morning,Wednesday,12,0,1,2,1,3,3.75,0.92,9.71,1,28,40,8,High,-0.44,168,0,38.05
+TKT-10225,Low,Access Issue,Account Locked,Email,Infra Team,Bengaluru,Low,Medium,L2 User,Morning,Wednesday,2,0,1,0,1,0,2.36,3.5,0.6,0,37,23,24,Medium,0.2,194,3,15.77
+TKT-10226,Medium,Password Reset,AD Reset,Monitoring,IAM Team,Mumbai,Medium,High,L1 User,Morning,Friday,11,0,0,1,0,0,5.77,5.52,7.44,0,33,23,16,Low,0.13,189,1,18.2
+TKT-10227,High,VPN Issue,Authentication,Chat,Network Team,Bengaluru,Medium,Low,L1 User,Morning,Tuesday,6,0,0,0,0,3,0.1,0.64,3.6,0,39,28,8,Low,0.05,204,0,18.7
+TKT-10228,Medium,Security Incident,Endpoint Alert,Portal,Messaging Team,Hyderabad,High,High,L1 User,Morning,Monday,8,0,0,1,1,1,4.17,9.58,14.25,2,45,21,16,Low,0.43,74,1,67.04
+TKT-10229,Medium,Application Outage,API,Monitoring,Desktop Team,Hyderabad,Medium,Low,L1 User,Morning,Sunday,5,1,0,1,0,0,2.36,6.47,18.69,1,4,31,16,Low,0.51,101,2,34.33
+TKT-10230,Medium,VPN Issue,Connection Fail,Phone,Infra Team,Chennai,Low,Medium,L2 User,Morning,Friday,12,0,0,0,1,4,2.21,2.31,6.01,4,36,32,16,Medium,0.23,190,2,19.2
+TKT-10231,Medium,Email Issue,Outlook,Portal,Messaging Team,Hyderabad,Low,Medium,L1 User,Evening,Saturday,9,1,1,1,0,2,3.93,11.23,2.54,1,15,21,16,High,0.03,110,1,25.19
+TKT-10232,Medium,Access Issue,MFA,Portal,IAM Team,Bengaluru,Medium,Low,L1 User,Evening,Thursday,1,0,1,0,1,3,3.27,6.71,4.04,1,51,8,16,Low,-0.04,117,2,19.04
+TKT-10233,Medium,Database Incident,Connection,Monitoring,Messaging Team,Mumbai,Low,Low,L1 User,Evening,Saturday,10,1,0,1,0,0,3.6,5.37,18.58,2,7,15,16,Critical,0.3,73,0,30.08
+TKT-10234,Medium,Email Issue,Mailbox Full,Monitoring,App Support,Pune,High,Medium,L1 User,Evening,Saturday,5,1,0,0,0,0,2.8,6.24,6.73,1,3,40,16,Low,0.26,67,0,25.66
+TKT-10235,Low,Access Issue,Role Access,Portal,IAM Team,Mumbai,High,Medium,Manager,Morning,Friday,11,0,1,1,1,1,4.35,6.66,5.72,5,9,18,24,High,-0.1,183,2,26.01
+TKT-10236,High,Security Incident,Endpoint Alert,Portal,Security Team,Bengaluru,Low,High,Manager,Evening,Saturday,4,1,0,4,1,4,3.18,5.24,15.59,2,29,26,8,High,0.17,101,3,55.9
+TKT-10237,Low,Access Issue,Role Access,Phone,Security Team,Hyderabad,Medium,High,L2 User,Morning,Saturday,2,1,0,0,0,1,0.1,7.52,10.71,1,55,1,24,High,0.1,20,0,19.4
+TKT-10238,High,Network Issue,Switch,Email,IAM Team,Chennai,Medium,Medium,VIP,Evening,Monday,12,0,0,2,1,3,0.1,7.83,10.1,2,24,4,8,High,-0.15,149,2,31.38
+TKT-10239,Medium,Email Issue,Delivery,Chat,Network Team,Pune,Medium,High,L2 User,Evening,Saturday,7,1,0,2,1,2,1.59,0.56,6.34,2,43,18,16,Medium,-0.03,91,2,18.37
+TKT-10240,Medium,Password Reset,Expired Password,Portal,App Support,Chennai,Low,Medium,Manager,Evening,Sunday,7,1,0,1,1,1,0.1,4.66,5.21,0,28,14,16,Medium,0.45,163,2,12.05
+TKT-10241,Low,Application Outage,API,Monitoring,App Support,Bengaluru,High,High,L1 User,Morning,Friday,1,0,0,1,1,3,8.22,5.95,17.68,2,18,35,24,High,-0.66,141,0,54.73
+TKT-10242,Low,Email Issue,Outlook,Portal,Desktop Team,Pune,Low,Low,L1 User,Evening,Sunday,8,1,0,0,1,0,0.1,3.29,4.55,0,33,35,24,Critical,-0.21,153,2,13.88
+TKT-10243,Low,Database Incident,Storage,Email,DB Team,Hyderabad,High,Medium,L1 User,Morning,Saturday,10,1,0,3,1,5,3.55,5.34,21.89,0,33,25,24,Medium,0.56,107,1,42.11
+TKT-10244,Medium,Software Issue,Installation,Portal,Desktop Team,Hyderabad,Low,Medium,L1 User,Night,Saturday,7,1,2,0,1,1,3.21,12.32,9.72,0,35,19,16,High,0.35,201,0,27.86
+TKT-10245,Medium,Application Outage,Backend,Portal,IAM Team,Mumbai,Low,Medium,L1 User,Evening,Thursday,8,0,0,0,1,3,3.12,4.35,12.35,0,24,5,16,Medium,0.44,279,1,25.97
+TKT-10246,High,Network Issue,Switch,Chat,Messaging Team,Chennai,Medium,Low,VIP,Morning,Friday,12,0,0,0,1,2,3.36,9.82,10.56,2,54,29,8,Medium,0.2,199,0,23.02
+TKT-10247,Critical,Database Incident,Connection,Chat,Security Team,Delhi,Medium,Medium,Manager,Night,Thursday,10,0,0,1,0,0,0.1,4.64,22.64,2,64,25,4,High,-0.09,141,0,60.85
+TKT-10248,High,Printer Issue,Driver,Monitoring,App Support,Pune,Medium,High,L1 User,Night,Monday,11,0,2,0,0,2,2.08,7.99,11.97,0,23,35,8,Critical,-0.23,171,0,37.87
+TKT-10249,Low,Network Issue,Latency,Chat,Network Team,Chennai,High,High,L1 User,Morning,Wednesday,5,0,0,0,1,5,5.42,6.11,10.01,0,37,27,24,Critical,0.15,164,0,29.54
+TKT-10250,Critical,Security Incident,Malware,Portal,Desktop Team,Pune,Medium,Low,Manager,Morning,Wednesday,2,0,0,2,1,2,0.1,2.02,16.07,0,32,30,4,Low,-0.67,176,0,47.86
+TKT-10251,High,Application Outage,Frontend,Chat,Desktop Team,Bengaluru,Low,Low,VIP,Morning,Thursday,8,0,0,1,0,0,3.9,1.15,21.35,1,2,39,8,Low,0.52,207,0,32.75
+TKT-10252,Critical,VPN Issue,Client Error,Portal,Desktop Team,Mumbai,Medium,High,Manager,Morning,Tuesday,2,0,0,1,0,0,5.2,4.88,8.97,0,38,22,4,High,-0.09,112,0,37.96
+TKT-10253,Low,Server Incident,Memory,Email,App Support,Mumbai,Medium,Low,L2 User,Evening,Friday,2,0,1,0,1,0,3.48,2.49,10.02,0,35,7,24,Medium,0.37,142,2,21.27
+TKT-10254,Medium,Access Issue,Account Locked,Chat,Messaging Team,Pune,Medium,High,L1 User,Morning,Monday,8,0,3,0,1,1,4.04,0.4,5.21,0,53,27,16,Low,-0.12,123,1,21.64
+TKT-10255,High,Password Reset,Forgot Password,Chat,Infra Team,Bengaluru,Low,Medium,L1 User,Morning,Thursday,11,0,0,0,1,2,0.35,11.47,0.86,1,39,30,8,Low,-0.52,127,0,13.85
+TKT-10256,Low,Password Reset,AD Reset,Chat,DB Team,Delhi,Medium,Medium,L1 User,Evening,Wednesday,3,0,0,0,1,0,3.93,6.37,1.48,0,64,15,24,Medium,-0.41,95,0,11.49
+TKT-10257,Medium,Security Incident,Malware,Chat,App Support,Bengaluru,Low,Medium,L2 User,Evening,Monday,11,0,0,2,0,2,4.28,2.97,23.49,0,22,16,16,Medium,0.71,156,2,35.58
+TKT-10258,Medium,Security Incident,Endpoint Alert,Email,IAM Team,Pune,Low,High,L2 User,Evening,Wednesday,1,0,0,2,0,0,6.1,8.51,23.31,0,22,9,16,Medium,0.27,210,1,44.98
+TKT-10259,Low,Security Incident,Endpoint Alert,Chat,Network Team,Hyderabad,High,Medium,L1 User,Night,Thursday,12,0,2,3,1,2,4.22,4.15,18.2,0,1,36,24,Medium,-0.0,104,1,50.72
+TKT-10260,High,Access Issue,Account Locked,Email,Infra Team,Hyderabad,Low,Medium,VIP,Morning,Monday,11,0,0,1,1,4,3.71,0.4,3.77,3,51,5,8,Low,-0.57,234,0,16.27
+TKT-10261,Medium,Hardware Issue,Peripheral,Portal,Messaging Team,Pune,Medium,Medium,L1 User,Evening,Thursday,5,0,2,3,1,2,2.19,8.06,7.36,1,37,21,16,Critical,0.05,186,0,35.92
+TKT-10262,Medium,Password Reset,Forgot Password,Chat,Messaging Team,Chennai,Low,Medium,Manager,Morning,Friday,2,0,0,1,1,2,1.37,9.14,4.68,0,41,21,16,Critical,-0.13,189,1,18.18
+TKT-10263,High,Network Issue,Latency,Portal,Infra Team,Bengaluru,Low,High,VIP,Morning,Wednesday,2,0,0,0,0,4,2.22,4.79,7.4,1,9,18,8,Medium,-0.16,113,0,29.94
+TKT-10264,Low,Server Incident,Memory,Email,Security Team,Chennai,Medium,Low,L1 User,Night,Thursday,10,0,0,0,0,0,0.49,2.55,13.03,2,22,17,24,Low,-0.3,163,0,24.12
+TKT-10265,Medium,Printer Issue,Driver,Chat,Network Team,Pune,Low,High,L2 User,Morning,Sunday,5,1,0,1,1,8,3.62,2.04,6.99,2,50,14,16,High,-0.2,109,0,19.06
+TKT-10266,High,Hardware Issue,Peripheral,Chat,Infra Team,Bengaluru,Medium,Medium,L1 User,Evening,Wednesday,9,0,0,1,1,7,0.1,4.46,16.43,5,38,36,8,Low,-0.05,170,0,40.87
+TKT-10267,Medium,Database Incident,Deadlock,Monitoring,DB Team,Mumbai,High,Medium,L1 User,Evening,Thursday,11,0,3,0,1,5,2.93,9.82,18.58,1,1,7,16,High,0.23,65,1,57.61
+TKT-10268,Low,Printer Issue,Paper Jam,Chat,DB Team,Delhi,High,Low,Manager,Morning,Saturday,7,1,1,0,1,7,1.46,10.17,5.34,5,41,35,24,Medium,0.48,241,0,26.25
+TKT-10269,Medium,Software Issue,License Error,Email,IAM Team,Pune,High,Medium,L1 User,Morning,Sunday,6,1,0,2,1,0,3.73,6.47,8.8,3,11,31,16,High,0.28,254,0,33.66
+TKT-10270,Low,Printer Issue,Offline,Email,IAM Team,Pune,Medium,High,L1 User,Evening,Thursday,11,0,0,3,1,5,0.78,5.57,1.16,3,43,19,24,High,-0.3,104,1,24.72
+TKT-10271,Critical,Printer Issue,Paper Jam,Chat,DB Team,Pune,High,High,L1 User,Evening,Saturday,9,1,0,4,1,3,2.41,9.96,9.38,3,50,21,4,Low,-0.08,128,0,50.01
+TKT-10272,High,Network Issue,Latency,Portal,App Support,Pune,Low,High,L1 User,Evening,Wednesday,2,0,0,0,1,2,1.68,9.89,10.8,0,22,27,8,Low,-0.38,147,2,27.96
+TKT-10273,Low,Email Issue,Outlook,Email,Messaging Team,Pune,Medium,Medium,L2 User,Evening,Thursday,11,0,0,2,1,3,2.79,2.49,0.6,0,27,2,24,Low,0.01,128,0,13.87
+TKT-10274,High,Email Issue,Mailbox Full,Portal,Security Team,Bengaluru,Medium,Medium,VIP,Evening,Tuesday,8,0,0,3,0,0,2.43,8.1,6.58,1,50,38,8,Medium,0.12,148,0,27.61
+TKT-10275,Medium,Access Issue,Account Locked,Portal,App Support,Pune,High,Low,Manager,Evening,Monday,8,0,0,0,1,3,4.42,7.76,7.75,0,31,34,16,Medium,0.23,209,0,19.28
+TKT-10276,Low,Email Issue,Mailbox Full,Email,Messaging Team,Chennai,Medium,High,L1 User,Morning,Thursday,6,0,0,0,0,2,1.72,5.38,4.89,3,1,14,24,High,-0.28,125,0,20.94
+TKT-10277,Medium,Access Issue,Role Access,Portal,App Support,Bengaluru,Medium,Low,L2 User,Night,Thursday,10,0,1,2,0,0,1.83,1.77,1.53,0,54,12,16,Low,0.07,172,0,14.25
+TKT-10278,Medium,Password Reset,Expired Password,Portal,Messaging Team,Bengaluru,Medium,Low,Manager,Morning,Saturday,10,1,1,3,1,6,3.92,9.14,0.6,2,23,22,16,High,0.54,188,0,23.13
+TKT-10279,Medium,Password Reset,AD Reset,Portal,Messaging Team,Mumbai,High,Medium,L2 User,Morning,Thursday,5,0,0,0,1,4,2.65,5.4,5.06,2,25,13,16,Medium,0.94,161,1,14.69
+TKT-10280,High,Software Issue,License Error,Email,Messaging Team,Chennai,Low,Medium,L2 User,Evening,Saturday,5,1,2,2,1,4,3.76,7.16,8.16,0,9,18,8,Medium,-0.43,145,0,29.11
+TKT-10281,High,Access Issue,Account Locked,Email,Security Team,Mumbai,High,Medium,L2 User,Morning,Friday,7,0,0,2,1,0,2.32,3.34,3.07,0,42,22,8,Critical,-0.21,168,3,22.1
+TKT-10282,High,Password Reset,Forgot Password,Portal,Desktop Team,Pune,Low,Low,VIP,Night,Saturday,3,1,1,0,0,0,3.97,2.24,6.43,0,23,28,8,Low,0.07,112,0,16.29
+TKT-10283,High,Database Incident,Connection,Chat,IAM Team,Hyderabad,Medium,Medium,L1 User,Morning,Wednesday,6,0,0,0,1,5,4.64,4.29,18.64,3,10,12,8,Medium,-0.06,34,1,47.75
+TKT-10284,Low,VPN Issue,Authentication,Email,Desktop Team,Mumbai,Low,Low,L1 User,Evening,Thursday,12,0,0,1,1,0,3.57,7.53,12.75,3,17,13,24,High,0.62,97,1,21.69
+TKT-10285,Medium,Access Issue,MFA,Phone,Infra Team,Pune,Medium,High,L2 User,Morning,Tuesday,6,0,0,3,0,0,5.62,10.14,7.09,2,22,37,16,Critical,-0.12,242,0,34.7
+TKT-10286,Medium,Printer Issue,Driver,Phone,Network Team,Delhi,Medium,Medium,L2 User,Evening,Saturday,9,1,0,4,0,0,0.42,10.11,4.72,1,1,17,16,Medium,-0.12,180,0,29.38
+TKT-10287,Medium,Printer Issue,Driver,Chat,Messaging Team,Mumbai,Low,Medium,L1 User,Morning,Saturday,10,1,0,0,1,4,1.69,8.78,3.34,5,20,27,16,Medium,0.12,80,0,20.05
+TKT-10288,Low,Email Issue,Mailbox Full,Chat,IAM Team,Mumbai,Low,High,Manager,Evening,Thursday,10,0,1,2,1,2,0.1,4.79,5.72,1,7,27,24,Low,0.22,111,3,22.1
+TKT-10289,Low,Network Issue,Switch,Email,Infra Team,Pune,High,Medium,L2 User,Night,Thursday,1,0,0,1,0,0,5.9,5.45,3.48,3,28,13,24,Medium,0.88,166,1,26.39
+TKT-10290,Critical,Security Incident,Endpoint Alert,Email,Infra Team,Chennai,High,Medium,L1 User,Night,Sunday,2,1,0,0,1,2,0.32,7.78,16.93,1,28,25,4,Critical,-0.23,183,0,84.49
+TKT-10291,Medium,Application Outage,API,Monitoring,IAM Team,Delhi,Low,Medium,Manager,Morning,Monday,9,0,1,0,0,0,0.33,2.4,11.89,5,52,16,16,High,-0.19,181,0,31.77
+TKT-10292,High,Database Incident,Storage,Portal,DB Team,Chennai,Low,Low,L2 User,Night,Thursday,6,0,1,0,1,5,0.1,4.9,21.66,0,10,10,8,Medium,-0.41,151,1,32.74
+TKT-10293,Critical,VPN Issue,Authentication,Chat,App Support,Mumbai,Medium,Medium,Manager,Morning,Thursday,10,0,0,1,1,3,4.66,11.37,9.16,5,41,41,4,Critical,0.18,178,1,37.2
+TKT-10294,Medium,Printer Issue,Driver,Portal,Network Team,Hyderabad,Medium,Low,L1 User,Morning,Wednesday,9,0,1,0,1,7,4.46,6.13,10.99,1,22,38,16,Critical,0.3,169,1,21.85
+TKT-10295,Low,Application Outage,Backend,Portal,Security Team,Hyderabad,Low,Medium,Manager,Night,Monday,7,0,1,0,1,2,2.56,7.59,20.79,2,9,24,24,Low,-0.41,91,0,31.48
+TKT-10296,High,Application Outage,Backend,Portal,Network Team,Delhi,Medium,Low,L1 User,Morning,Thursday,4,0,0,0,1,5,3.38,3.08,17.33,3,49,17,8,Medium,-0.68,142,3,37.58
+TKT-10297,Medium,Printer Issue,Offline,Chat,Network Team,Pune,Low,Low,Manager,Evening,Sunday,7,1,1,0,1,0,2.73,8.95,0.6,0,20,25,16,High,0.35,155,0,19.48
+TKT-10298,Medium,Security Incident,Phishing,Portal,Security Team,Mumbai,Low,Low,Manager,Morning,Thursday,8,0,0,2,1,2,5.34,6.82,23.28,5,26,28,16,High,0.44,119,0,36.93
+TKT-10299,Medium,Network Issue,Switch,Monitoring,Messaging Team,Delhi,Low,Medium,L1 User,Night,Thursday,9,0,0,0,1,1,4.01,5.37,4.34,0,42,18,16,Low,0.53,68,1,16.7
+TKT-10300,High,Network Issue,Switch,Email,Infra Team,Mumbai,Medium,Medium,L1 User,Night,Tuesday,2,0,1,0,1,4,4.6,6.06,2.77,0,31,12,8,High,-0.64,173,1,26.28
+TKT-10301,Critical,Security Incident,Phishing,Portal,Infra Team,Bengaluru,Medium,Medium,Manager,Morning,Tuesday,1,0,0,0,1,8,1.11,3.83,31.53,5,3,32,4,Low,0.17,128,2,70.4
+TKT-10302,Critical,Email Issue,Mailbox Full,Portal,Desktop Team,Pune,Medium,Low,Manager,Morning,Wednesday,3,0,0,3,1,0,2.34,6.16,3.54,0,28,31,4,Medium,-0.09,64,0,22.41
+TKT-10303,Low,Hardware Issue,Laptop,Chat,App Support,Bengaluru,Low,High,L1 User,Evening,Tuesday,6,0,0,1,1,3,2.87,7.31,9.83,0,11,18,24,Critical,-0.28,195,2,26.69
+TKT-10304,Medium,Access Issue,Role Access,Monitoring,DB Team,Chennai,Low,Low,L1 User,Morning,Friday,6,0,2,0,0,2,1.25,5.62,2.95,0,31,19,16,Medium,-0.42,53,2,20.11
+TKT-10305,Critical,Server Incident,CPU,Portal,Desktop Team,Hyderabad,High,Medium,L2 User,Evening,Saturday,4,1,2,1,1,4,1.89,8.69,11.07,1,34,35,4,Medium,-0.14,241,0,75.28
+TKT-10306,Medium,Email Issue,Delivery,Email,App Support,Mumbai,Medium,Medium,L1 User,Evening,Sunday,12,1,1,1,1,2,2.68,4.58,10.86,0,53,13,16,Critical,0.51,202,0,22.78
+TKT-10307,High,Database Incident,Connection,Portal,Infra Team,Pune,Medium,Medium,L1 User,Morning,Monday,3,0,2,1,1,1,6.39,4.74,15.41,1,10,19,8,Critical,-0.14,54,0,51.19
+TKT-10308,Low,Hardware Issue,Laptop,Portal,Messaging Team,Chennai,High,Medium,L2 User,Evening,Thursday,5,0,0,3,1,3,2.79,3.7,10.06,0,27,19,24,Low,-0.54,99,2,31.45
+TKT-10309,Medium,Printer Issue,Offline,Chat,Desktop Team,Pune,Medium,Low,L1 User,Morning,Sunday,9,1,1,4,1,4,4.87,9.66,8.36,0,9,35,16,Medium,0.97,119,0,28.2
+TKT-10310,Medium,Application Outage,Backend,Email,IAM Team,Bengaluru,Medium,Low,Manager,Evening,Saturday,3,1,0,0,0,0,3.46,7.36,21.8,1,1,24,16,Medium,-0.26,148,1,32.3
+TKT-10311,Medium,VPN Issue,Client Error,Email,Messaging Team,Mumbai,Medium,Low,Manager,Evening,Friday,1,0,0,1,1,4,0.1,2.87,5.78,4,8,5,16,Medium,0.01,136,0,18.56
+TKT-10312,Critical,Password Reset,AD Reset,Email,Security Team,Hyderabad,Medium,High,L1 User,Night,Thursday,5,0,0,0,1,3,3.53,8.22,0.6,0,31,39,4,High,-0.47,294,2,17.58
+TKT-10313,High,Access Issue,Account Locked,Phone,DB Team,Pune,High,Low,L2 User,Night,Monday,5,0,0,1,1,0,2.89,5.05,5.92,3,31,9,8,High,-0.27,130,2,21.45
+TKT-10314,High,Email Issue,Outlook,Phone,Infra Team,Chennai,High,Medium,L1 User,Morning,Wednesday,2,0,2,3,0,0,2.3,8.77,5.74,1,48,24,8,Medium,-0.54,181,0,36.55
+TKT-10315,Medium,Database Incident,Storage,Portal,Security Team,Chennai,Medium,Medium,L1 User,Morning,Sunday,1,1,1,0,1,2,4.01,5.95,20.76,2,34,17,16,Medium,0.53,174,2,42.47
+TKT-10316,High,Server Incident,Memory,Chat,Network Team,Pune,Medium,Medium,L1 User,Night,Friday,12,0,0,1,0,0,2.13,1.72,8.53,2,55,21,8,Low,-0.33,41,1,34.19
+TKT-10317,Low,Network Issue,Switch,Portal,Desktop Team,Chennai,Medium,Medium,L2 User,Morning,Friday,3,0,0,1,0,0,4.23,5.1,10.77,1,35,8,24,Medium,0.23,163,1,22.69
+TKT-10318,Medium,Hardware Issue,Peripheral,Monitoring,App Support,Mumbai,Low,Medium,L1 User,Morning,Thursday,10,0,0,0,1,3,0.16,4.91,8.59,0,20,18,16,Medium,0.66,156,0,22.23
+TKT-10319,Low,Access Issue,Role Access,Portal,Network Team,Pune,Medium,Medium,Manager,Evening,Friday,10,0,0,1,0,0,1.05,4.44,2.28,3,16,26,24,Low,0.29,20,1,17.46
+TKT-10320,Medium,Database Incident,Storage,Email,Security Team,Delhi,Low,Medium,L1 User,Night,Sunday,9,1,0,0,0,0,3.79,2.58,13.85,3,10,35,16,High,-0.05,137,0,32.86
+TKT-10321,High,Application Outage,Backend,Portal,Security Team,Chennai,High,Medium,L2 User,Morning,Saturday,9,1,0,2,0,0,2.35,4.28,21.13,3,1,17,8,Medium,0.14,125,0,64.62
+TKT-10322,Low,Printer Issue,Offline,Portal,IAM Team,Mumbai,Medium,Medium,L1 User,Evening,Wednesday,7,0,3,1,1,2,4.23,5.37,12.29,0,20,26,24,High,0.4,66,1,28.92
+TKT-10323,High,Network Issue,Latency,Phone,Infra Team,Chennai,Low,Low,L1 User,Night,Wednesday,9,0,0,1,0,0,2.56,6.19,5.24,2,16,15,8,High,0.23,132,1,24.46
+TKT-10324,High,Hardware Issue,Desktop,Email,App Support,Mumbai,Medium,Medium,L1 User,Evening,Saturday,2,1,0,0,1,1,1.98,7.1,11.58,0,14,8,8,High,0.03,154,2,34.53
+TKT-10325,Medium,VPN Issue,Connection Fail,Portal,IAM Team,Mumbai,Medium,Low,L1 User,Evening,Thursday,4,0,0,3,0,0,2.66,4.27,12.65,0,17,14,16,Medium,0.46,221,1,23.1
+TKT-10326,High,Network Issue,Switch,Portal,App Support,Delhi,High,Medium,L1 User,Morning,Thursday,12,0,2,4,1,5,3.67,2.25,6.98,1,10,14,8,High,-0.49,199,0,42.76
+TKT-10327,Medium,Software Issue,App Crash,Email,Infra Team,Hyderabad,Medium,Low,L1 User,Morning,Saturday,8,1,0,1,0,0,0.1,5.46,10.09,1,37,26,16,High,-0.58,147,0,22.83
+TKT-10328,Medium,Security Incident,Endpoint Alert,Monitoring,Infra Team,Mumbai,Low,Low,L1 User,Evening,Sunday,2,1,0,2,1,0,7.09,2.26,19.77,0,32,22,16,High,0.02,78,3,29.56
+TKT-10329,Medium,Network Issue,Switch,Monitoring,Network Team,Pune,High,High,L1 User,Night,Friday,10,0,1,3,1,1,5.1,2.89,9.97,0,25,10,16,Medium,0.4,70,2,39.1
+TKT-10330,High,Network Issue,Switch,Monitoring,IAM Team,Chennai,Medium,Medium,L2 User,Night,Thursday,11,0,1,0,0,2,2.78,10.26,4.28,1,40,22,8,Critical,-0.3,253,0,33.62
+TKT-10331,Critical,Application Outage,API,Portal,Infra Team,Bengaluru,Medium,Medium,L1 User,Morning,Friday,7,0,0,1,0,2,3.54,6.69,11.76,1,39,36,4,High,-0.74,118,1,58.26
+TKT-10332,Critical,Network Issue,Switch,Chat,DB Team,Bengaluru,Medium,High,L1 User,Evening,Thursday,7,0,0,0,1,2,4.41,4.91,7.92,1,27,31,4,Medium,0.03,95,0,37.99
+TKT-10333,Low,Password Reset,Forgot Password,Monitoring,Network Team,Pune,Low,High,L2 User,Morning,Friday,3,0,0,2,1,1,5.47,3.29,0.6,0,24,44,24,Low,0.4,199,0,15.05
+TKT-10334,Low,Software Issue,Installation,Phone,Security Team,Hyderabad,Low,Medium,L1 User,Morning,Sunday,9,1,0,1,0,0,3.55,12.31,8.93,4,13,7,24,Medium,-0.46,140,1,25.18
+TKT-10335,Critical,Application Outage,API,Phone,App Support,Hyderabad,Medium,Medium,L1 User,Evening,Sunday,8,1,1,2,0,1,3.84,6.1,16.5,0,38,24,4,Medium,0.3,61,1,59.41
+TKT-10336,High,Printer Issue,Driver,Chat,App Support,Mumbai,Low,Medium,Manager,Evening,Wednesday,7,0,2,0,0,0,2.17,7.38,3.13,0,29,28,8,High,0.08,226,0,28.84
+TKT-10337,Medium,Database Incident,Connection,Monitoring,Infra Team,Mumbai,Medium,Low,L2 User,Evening,Tuesday,8,0,0,2,1,2,2.75,3.57,27.3,1,17,18,16,Critical,-0.36,163,2,37.29
+TKT-10338,Low,Database Incident,Deadlock,Email,Messaging Team,Bengaluru,Medium,Low,L1 User,Evening,Sunday,12,1,0,0,0,0,0.29,2.95,22.04,2,48,39,24,Low,0.62,59,0,25.81
+TKT-10339,High,Printer Issue,Driver,Portal,Desktop Team,Chennai,Low,High,L2 User,Morning,Monday,2,0,1,0,0,0,0.1,6.33,11.75,4,30,31,8,Medium,-0.33,160,3,29.64
+TKT-10340,Low,Access Issue,Account Locked,Portal,Security Team,Bengaluru,Low,Low,L1 User,Morning,Saturday,1,1,1,1,0,0,0.78,9.33,5.9,3,16,28,24,Critical,0.32,215,1,26.12
+TKT-10341,Low,Application Outage,API,Portal,Network Team,Pune,High,Medium,L1 User,Evening,Saturday,5,1,0,1,1,2,2.38,8.61,19.15,1,20,36,24,Medium,0.46,177,0,43.03
+TKT-10342,Medium,VPN Issue,Client Error,Email,Infra Team,Bengaluru,Medium,Low,L2 User,Morning,Sunday,5,1,0,2,0,1,4.35,0.4,3.61,3,41,18,16,Medium,0.35,114,2,19.18
+TKT-10343,Medium,Database Incident,Storage,Email,Desktop Team,Mumbai,Low,Medium,Manager,Morning,Saturday,12,1,0,2,1,1,2.12,1.61,14.63,0,39,13,16,Low,0.26,223,0,30.11
+TKT-10344,Medium,Network Issue,Switch,Chat,Infra Team,Mumbai,High,Medium,L1 User,Morning,Friday,2,0,2,2,0,1,0.67,4.92,1.9,3,37,22,16,Critical,0.65,76,1,38.66
+TKT-10345,High,Application Outage,Backend,Portal,IAM Team,Chennai,Low,Low,L1 User,Morning,Tuesday,7,0,0,2,1,2,2.15,11.01,17.81,0,35,29,8,Medium,-0.57,236,0,34.36
+TKT-10346,Medium,Access Issue,Account Locked,Email,Infra Team,Bengaluru,Medium,Medium,L2 User,Evening,Sunday,7,1,1,1,0,0,3.4,3.04,8.48,0,7,24,16,High,0.54,140,1,24.51
+TKT-10347,High,Hardware Issue,Desktop,Portal,IAM Team,Bengaluru,High,High,L1 User,Night,Thursday,2,0,2,0,1,2,3.54,1.43,9.65,0,36,23,8,High,-0.12,131,0,56.55
+TKT-10348,Low,Network Issue,Connectivity,Portal,Security Team,Chennai,High,Medium,Manager,Morning,Monday,5,0,1,0,1,0,4.86,6.06,5.66,0,18,37,24,Critical,0.15,171,2,30.01
+TKT-10349,High,Email Issue,Mailbox Full,Portal,Infra Team,Bengaluru,Medium,Medium,L2 User,Morning,Wednesday,7,0,1,0,0,1,7.46,7.34,8.96,0,10,20,8,Low,-0.01,162,1,27.74
+TKT-10350,Low,Email Issue,Mailbox Full,Email,Security Team,Pune,High,Medium,L1 User,Night,Sunday,12,1,0,0,1,1,2.37,4.7,3.2,0,48,18,24,Medium,0.21,63,2,14.77
+TKT-10351,Medium,Hardware Issue,Desktop,Portal,Desktop Team,Bengaluru,Medium,High,Manager,Morning,Sunday,7,1,0,1,1,4,3.75,5.07,5.51,3,17,29,16,High,0.18,97,2,35.04
+TKT-10352,Low,Server Incident,OS,Portal,App Support,Bengaluru,High,Low,L1 User,Morning,Sunday,3,1,0,1,1,1,0.1,8.34,9.39,2,12,9,24,High,-0.02,186,1,28.92
+TKT-10353,Medium,Application Outage,Backend,Portal,DB Team,Pune,Low,High,L1 User,Night,Sunday,5,1,1,2,1,1,1.55,6.38,13.58,1,19,25,16,High,0.04,190,0,39.18
+TKT-10354,High,Hardware Issue,Laptop,Portal,IAM Team,Pune,Medium,Low,L2 User,Evening,Friday,6,0,2,1,0,0,1.17,4.82,7.94,1,21,17,8,Medium,-0.55,182,0,35.6
+TKT-10355,Medium,Access Issue,Role Access,Phone,Infra Team,Mumbai,Low,Low,L1 User,Morning,Sunday,8,1,0,1,0,0,3.68,4.59,7.28,2,46,28,16,Medium,-0.03,152,2,19.37
+TKT-10356,Low,Hardware Issue,Laptop,Portal,Messaging Team,Pune,Medium,Low,L1 User,Evening,Tuesday,4,0,0,4,0,0,4.26,5.23,8.55,0,54,26,24,Medium,0.37,216,0,24.32
+TKT-10357,Low,Hardware Issue,Peripheral,Portal,App Support,Hyderabad,Medium,Medium,L1 User,Night,Wednesday,4,0,0,1,1,3,0.1,4.74,14.5,0,13,12,24,Low,0.3,162,1,25.59
+TKT-10358,Low,Database Incident,Deadlock,Monitoring,Infra Team,Chennai,Medium,High,L1 User,Evening,Saturday,3,1,0,2,1,5,2.29,4.45,15.66,1,32,44,24,Low,0.34,117,0,42.72
+TKT-10359,Medium,Database Incident,Deadlock,Email,Desktop Team,Pune,Medium,Low,L1 User,Evening,Thursday,1,0,1,2,0,0,0.39,4.39,16.88,0,44,4,16,High,0.1,145,2,32.59
+TKT-10360,Low,Database Incident,Deadlock,Chat,Desktop Team,Pune,Medium,Low,L1 User,Evening,Monday,5,0,0,0,1,3,2.68,3.77,19.14,2,49,27,24,High,-0.2,125,0,28.46
+TKT-10361,High,VPN Issue,Client Error,Portal,Network Team,Hyderabad,High,Low,L1 User,Morning,Tuesday,4,0,0,0,0,2,2.27,4.02,10.03,5,19,26,8,Low,-0.46,146,1,27.59
+TKT-10362,Medium,Access Issue,MFA,Portal,App Support,Hyderabad,High,High,L1 User,Night,Monday,8,0,1,0,1,3,0.72,1.92,3.6,3,38,16,16,High,-0.69,98,1,24.04
+TKT-10363,Low,Hardware Issue,Peripheral,Email,Network Team,Chennai,Low,Low,L2 User,Morning,Monday,10,0,2,3,1,0,5.75,1.48,10.79,0,67,18,24,High,-0.03,145,0,24.44
+TKT-10364,Critical,Security Incident,Phishing,Monitoring,Infra Team,Pune,High,Medium,VIP,Morning,Friday,3,0,0,1,1,5,2.83,9.99,17.38,2,16,26,4,Low,0.08,153,1,90.69
+TKT-10365,High,Software Issue,App Crash,Email,Messaging Team,Hyderabad,High,Medium,L2 User,Evening,Friday,2,0,2,4,0,0,0.35,5.92,5.05,1,39,30,8,Low,-0.05,150,1,46.45
+TKT-10366,Low,Password Reset,Forgot Password,Portal,DB Team,Delhi,High,Low,L2 User,Morning,Wednesday,11,0,1,3,1,2,0.1,4.52,0.6,2,30,30,24,High,0.09,265,0,17.9
+TKT-10367,Medium,Email Issue,Delivery,Email,App Support,Chennai,Low,Low,Manager,Morning,Wednesday,11,0,0,0,1,0,0.1,1.86,5.03,1,17,19,16,Medium,0.3,113,2,11.07
+TKT-10368,High,VPN Issue,Connection Fail,Portal,Network Team,Pune,Low,Medium,L2 User,Night,Saturday,6,1,0,1,0,0,4.22,7.61,11.09,0,33,12,8,Critical,-0.16,155,1,24.98
+TKT-10369,Low,VPN Issue,Authentication,Email,Infra Team,Hyderabad,Medium,Medium,L2 User,Morning,Tuesday,4,0,0,0,1,3,2.45,0.4,0.6,0,63,17,24,Medium,-0.07,143,0,11.84
+TKT-10370,Critical,Security Incident,Endpoint Alert,Email,Messaging Team,Bengaluru,Medium,High,L1 User,Morning,Tuesday,4,0,1,1,1,4,2.13,1.01,14.12,2,39,12,4,Low,-0.1,136,0,79.3
+TKT-10371,Medium,Security Incident,Malware,Portal,Desktop Team,Bengaluru,High,High,L2 User,Night,Tuesday,12,0,0,0,0,3,4.68,8.97,21.6,0,41,32,16,Critical,-0.02,202,2,70.43
+TKT-10372,High,Password Reset,Forgot Password,Monitoring,Network Team,Pune,High,Medium,L1 User,Evening,Tuesday,11,0,1,2,0,0,3.85,6.76,0.6,3,41,12,8,Critical,0.09,41,0,19.42
+TKT-10373,Medium,Software Issue,License Error,Email,App Support,Chennai,Medium,Medium,L1 User,Night,Friday,4,0,0,1,1,4,4.83,8.81,8.46,5,35,38,16,Critical,0.26,74,1,34.16
+TKT-10374,Medium,Network Issue,Switch,Portal,Messaging Team,Pune,Medium,Medium,L1 User,Evening,Monday,3,0,1,0,1,4,1.56,3.96,13.06,0,1,29,16,Low,-0.26,154,2,26.04
+TKT-10375,High,Database Incident,Connection,Portal,Network Team,Bengaluru,Medium,Low,L2 User,Evening,Monday,3,0,0,4,0,0,3.8,1.79,20.49,2,50,32,8,High,-0.19,92,0,39.08
+TKT-10376,Medium,Security Incident,Endpoint Alert,Chat,Network Team,Delhi,High,Low,Manager,Evening,Tuesday,8,0,2,0,1,5,2.21,7.21,21.88,2,8,29,16,Medium,0.41,157,1,49.13
+TKT-10377,Medium,Security Incident,Endpoint Alert,Monitoring,Infra Team,Mumbai,Low,Medium,L2 User,Morning,Sunday,3,1,0,1,1,5,0.39,0.4,19.75,5,56,15,16,Medium,-0.68,119,0,34.17
+TKT-10378,High,Application Outage,Frontend,Portal,DB Team,Delhi,Medium,Medium,L1 User,Morning,Saturday,8,1,0,1,0,1,2.35,0.84,23.6,1,21,21,8,Medium,-0.55,157,3,47.89
+TKT-10379,High,Password Reset,Expired Password,Chat,Security Team,Pune,Medium,High,L1 User,Evening,Friday,6,0,0,0,1,5,1.32,0.4,0.6,5,41,1,8,Low,0.35,140,0,9.39
+TKT-10380,Critical,Software Issue,Installation,Email,Infra Team,Bengaluru,Medium,Low,L2 User,Night,Sunday,1,1,1,0,1,0,5.3,2.41,7.7,3,54,22,4,High,-0.12,105,1,30.36
+TKT-10381,Low,Security Incident,Phishing,Phone,Security Team,Bengaluru,Low,Medium,VIP,Morning,Sunday,10,1,0,0,1,5,4.62,7.79,26.17,3,52,14,24,High,0.3,207,0,32.57
+TKT-10382,Medium,Software Issue,Installation,Email,Security Team,Mumbai,Medium,High,Manager,Morning,Tuesday,9,0,0,3,1,6,1.18,5.14,11.24,1,50,28,16,Critical,-0.13,190,2,36.65
+TKT-10383,Medium,Software Issue,App Crash,Email,Security Team,Pune,Low,Medium,L2 User,Morning,Tuesday,11,0,0,3,1,1,2.01,4.65,15.56,4,34,18,16,High,-0.5,53,1,28.0
+TKT-10384,High,Security Incident,Phishing,Chat,Network Team,Mumbai,High,Medium,L2 User,Morning,Sunday,3,1,0,3,1,1,3.26,7.05,15.21,0,25,29,8,Medium,0.02,123,0,66.29
+TKT-10385,High,Application Outage,Backend,Chat,Messaging Team,Chennai,Low,Medium,Manager,Morning,Saturday,8,1,0,0,0,0,3.57,8.36,17.32,1,19,30,8,High,-0.21,118,0,36.22
+TKT-10386,High,Database Incident,Connection,Chat,Infra Team,Pune,Low,High,L1 User,Morning,Tuesday,8,0,0,1,1,2,0.55,6.77,19.65,2,29,40,8,High,0.3,99,0,47.99
+TKT-10387,Medium,Access Issue,Role Access,Portal,App Support,Delhi,Low,Medium,Manager,Evening,Saturday,6,1,2,2,0,0,2.39,9.07,2.72,0,1,19,16,High,0.65,97,1,27.0
+TKT-10388,Medium,Server Incident,Memory,Chat,Infra Team,Mumbai,Medium,Medium,L1 User,Evening,Sunday,6,1,0,0,0,0,2.96,2.62,13.92,5,19,21,16,High,0.5,20,1,35.02
+TKT-10389,High,Software Issue,License Error,Email,Network Team,Mumbai,High,Medium,L1 User,Evening,Tuesday,8,0,0,2,1,1,2.08,3.19,4.75,0,7,19,8,Medium,-0.11,248,0,37.33
+TKT-10390,High,Hardware Issue,Peripheral,Email,Desktop Team,Pune,Medium,Medium,L1 User,Evening,Wednesday,3,0,2,0,0,0,4.84,15.2,16.27,1,39,30,8,High,-0.59,136,0,44.7
+TKT-10391,Medium,Hardware Issue,Desktop,Phone,Security Team,Delhi,High,Medium,L1 User,Night,Monday,12,0,1,0,1,2,0.98,6.8,10.89,4,24,14,16,Low,0.04,70,0,39.46
+TKT-10392,High,Network Issue,Latency,Email,App Support,Delhi,Medium,Medium,L2 User,Evening,Friday,7,0,1,0,1,3,2.49,8.65,4.78,4,25,14,8,Medium,-0.17,105,1,30.71
+TKT-10393,Low,Security Incident,Phishing,Email,Messaging Team,Pune,Medium,Medium,L1 User,Evening,Monday,10,0,2,1,1,0,3.94,0.4,15.05,0,67,40,24,Medium,0.22,37,0,33.96
+TKT-10394,Medium,Application Outage,Frontend,Email,Infra Team,Bengaluru,Low,High,L1 User,Morning,Monday,8,0,0,1,1,1,1.65,5.04,14.31,1,22,17,16,Medium,0.25,118,1,32.69
+TKT-10395,Medium,Access Issue,MFA,Chat,Infra Team,Pune,Medium,Low,L2 User,Morning,Friday,2,0,1,0,0,3,1.27,9.34,6.6,1,23,25,16,High,0.24,102,1,24.89
+TKT-10396,Low,Software Issue,License Error,Chat,Network Team,Hyderabad,Low,Medium,L1 User,Evening,Sunday,7,1,0,3,1,2,7.32,0.88,12.35,2,30,49,24,Low,-0.15,139,1,26.96
+TKT-10397,High,Access Issue,Account Locked,Phone,App Support,Bengaluru,High,Medium,L1 User,Morning,Tuesday,9,0,1,2,1,7,0.7,4.91,3.27,1,47,31,8,Medium,-0.44,122,2,27.95
+TKT-10398,Medium,Application Outage,Frontend,Email,DB Team,Bengaluru,Medium,Medium,Manager,Night,Wednesday,6,0,1,3,1,4,1.09,2.82,15.62,0,31,23,16,High,-0.3,69,3,41.52
+TKT-10399,Medium,Security Incident,Endpoint Alert,Chat,DB Team,Bengaluru,High,High,L1 User,Evening,Tuesday,5,0,0,0,1,2,5.43,6.71,20.92,0,59,9,16,Low,0.03,62,0,61.08
+TKT-10400,Medium,Database Incident,Deadlock,Portal,IAM Team,Bengaluru,Medium,Medium,L1 User,Morning,Friday,2,0,3,0,0,0,2.73,4.24,19.86,1,10,27,16,Critical,0.36,139,0,46.92
+TKT-10401,High,Server Incident,OS,Monitoring,IAM Team,Bengaluru,Low,Medium,L1 User,Evening,Sunday,6,1,0,0,1,2,2.18,5.4,18.87,0,8,40,8,Low,-0.31,20,1,32.67
+TKT-10402,Medium,VPN Issue,Client Error,Phone,Network Team,Hyderabad,Medium,High,Manager,Night,Friday,8,0,2,3,0,0,0.1,2.42,0.6,0,56,22,16,Low,0.92,162,0,27.69
+TKT-10403,High,Printer Issue,Driver,Portal,Desktop Team,Pune,Medium,Low,L2 User,Evening,Thursday,9,0,0,0,1,2,3.56,3.45,5.51,2,1,25,8,High,0.29,140,0,19.9
+TKT-10404,Low,Server Incident,CPU,Email,App Support,Hyderabad,Low,Low,L1 User,Morning,Sunday,8,1,0,0,1,2,4.9,2.37,11.22,2,1,29,24,High,0.48,136,1,22.76
+TKT-10405,Low,Network Issue,Connectivity,Portal,Security Team,Bengaluru,Low,Low,Manager,Night,Friday,11,0,0,0,0,2,2.69,8.37,10.56,2,45,39,24,Low,-0.36,176,2,25.5
+TKT-10406,Low,VPN Issue,Connection Fail,Email,Messaging Team,Pune,Low,Medium,Manager,Morning,Wednesday,7,0,0,0,1,0,2.84,9.11,13.05,2,58,25,24,Medium,0.29,139,0,18.5
+TKT-10407,Medium,Database Incident,Connection,Email,IAM Team,Bengaluru,Low,High,L1 User,Night,Wednesday,12,0,0,0,1,4,0.1,7.14,23.66,0,41,31,16,Critical,-0.72,114,0,36.6
+TKT-10408,Medium,Password Reset,AD Reset,Chat,Messaging Team,Delhi,Low,High,L2 User,Evening,Wednesday,10,0,2,0,0,0,2.49,14.2,5.63,1,35,31,16,Critical,0.58,130,2,25.54
+TKT-10409,Medium,Printer Issue,Offline,Email,Desktop Team,Mumbai,Medium,Medium,L1 User,Evening,Thursday,11,0,0,0,1,3,1.71,8.37,5.78,0,18,38,16,Medium,0.09,169,0,21.8
+TKT-10410,High,Database Incident,Storage,Phone,DB Team,Hyderabad,High,Low,L1 User,Morning,Saturday,7,1,0,1,1,3,4.92,3.03,10.83,2,18,6,8,Low,0.28,70,0,42.05
+TKT-10411,Critical,Email Issue,Delivery,Portal,App Support,Pune,Low,Low,L1 User,Evening,Sunday,8,1,0,4,0,0,0.1,8.21,0.6,0,27,28,4,Low,0.38,179,1,21.5
+TKT-10412,High,Server Incident,Memory,Portal,DB Team,Chennai,Low,Medium,L1 User,Morning,Wednesday,5,0,0,0,0,0,3.24,0.4,18.96,0,19,29,8,Low,-0.07,76,0,28.22
+TKT-10413,Medium,VPN Issue,Client Error,Monitoring,Infra Team,Delhi,Low,Low,L2 User,Evening,Thursday,2,0,1,0,0,1,0.1,0.4,6.23,4,38,24,16,High,-0.34,139,1,21.04
+TKT-10414,Critical,Server Incident,Memory,Chat,Security Team,Hyderabad,High,Medium,L1 User,Evening,Wednesday,7,0,1,0,1,3,3.51,6.82,17.11,0,23,13,4,Medium,-0.61,93,0,68.57
+TKT-10415,Critical,Security Incident,Phishing,Monitoring,Infra Team,Chennai,High,Medium,L2 User,Night,Monday,1,0,2,0,0,0,2.63,7.18,19.18,0,1,29,4,Low,0.11,212,0,90.88
+TKT-10416,Critical,Server Incident,OS,Phone,App Support,Delhi,Medium,High,L1 User,Evening,Friday,10,0,0,0,1,0,2.65,7.04,17.23,0,1,36,4,High,-0.57,96,1,67.19
+TKT-10417,Critical,Security Incident,Malware,Portal,Desktop Team,Chennai,High,Medium,L1 User,Night,Thursday,4,0,0,3,1,0,1.47,9.8,16.34,0,28,26,4,Medium,-0.12,173,0,87.76
+TKT-10418,Low,Application Outage,Backend,Chat,Security Team,Hyderabad,Medium,High,L2 User,Evening,Friday,3,0,0,0,1,0,2.06,4.34,14.56,0,35,28,24,High,-0.48,154,0,39.12
+TKT-10419,Medium,VPN Issue,Connection Fail,Portal,Desktop Team,Delhi,Medium,High,L1 User,Evening,Wednesday,9,0,0,0,1,2,3.34,6.21,7.13,1,42,22,16,Low,0.3,95,0,21.07
+TKT-10420,High,VPN Issue,Connection Fail,Email,Desktop Team,Hyderabad,High,Medium,L1 User,Morning,Friday,1,0,0,0,0,1,6.93,3.15,0.6,0,23,30,8,High,-0.18,126,1,29.29
+TKT-10421,Medium,Software Issue,App Crash,Chat,Network Team,Chennai,Medium,Medium,L1 User,Morning,Saturday,3,1,0,0,1,0,4.7,2.59,9.0,0,44,31,16,High,0.35,215,1,20.8
+TKT-10422,Low,Application Outage,API,Chat,Infra Team,Delhi,Low,Medium,L1 User,Morning,Sunday,10,1,0,2,0,0,1.99,7.99,17.23,0,1,7,24,High,0.4,129,0,31.36
+TKT-10423,Critical,Access Issue,Role Access,Phone,DB Team,Hyderabad,High,Medium,Manager,Morning,Thursday,4,0,2,2,1,2,0.1,3.36,5.81,1,38,29,4,Medium,-0.41,50,1,31.21
+TKT-10424,Low,VPN Issue,Connection Fail,Email,App Support,Mumbai,Medium,Medium,L2 User,Night,Saturday,12,1,2,0,0,0,2.16,1.96,6.46,0,28,15,24,Medium,-0.18,161,1,23.93
+TKT-10425,Critical,Hardware Issue,Desktop,Chat,Messaging Team,Delhi,Low,Medium,Manager,Evening,Monday,7,0,0,2,0,1,0.1,2.13,3.21,2,55,27,4,Medium,-0.69,127,2,33.28
+TKT-10426,Medium,Application Outage,Backend,Portal,App Support,Chennai,Low,Low,L1 User,Night,Saturday,3,1,1,1,0,2,1.86,14.64,15.02,0,9,21,16,Critical,0.2,35,0,30.22
+TKT-10427,Medium,VPN Issue,Connection Fail,Portal,Messaging Team,Chennai,Medium,High,L2 User,Evening,Tuesday,6,0,1,1,1,0,1.84,3.09,9.3,0,3,18,16,Medium,0.53,215,0,26.81
+TKT-10428,Low,Email Issue,Delivery,Chat,IAM Team,Chennai,Medium,High,L2 User,Morning,Thursday,4,0,0,0,1,3,1.43,4.91,14.16,0,36,16,24,Critical,0.37,182,1,21.42
+TKT-10429,Medium,Software Issue,App Crash,Monitoring,IAM Team,Delhi,High,High,L2 User,Evening,Monday,2,0,0,2,1,2,2.12,5.62,7.8,0,26,19,16,Critical,0.48,24,0,35.74
+TKT-10430,Low,Printer Issue,Offline,Chat,App Support,Chennai,Medium,Low,L1 User,Evening,Wednesday,6,0,0,0,1,2,7.35,4.26,7.57,4,37,32,24,Medium,0.08,90,1,21.13
+TKT-10431,High,Database Incident,Deadlock,Portal,IAM Team,Pune,Low,Low,Manager,Evening,Wednesday,6,0,0,2,1,3,1.63,5.56,11.57,2,30,43,8,Medium,-0.48,137,0,32.09
+TKT-10432,Low,Database Incident,Connection,Monitoring,Desktop Team,Hyderabad,Medium,High,L1 User,Evening,Thursday,5,0,0,3,1,4,3.85,4.11,17.29,2,27,35,24,Critical,0.11,135,0,45.46
+TKT-10433,Critical,Server Incident,CPU,Phone,Network Team,Mumbai,High,Medium,Manager,Morning,Friday,8,0,0,1,1,2,0.1,6.79,14.06,2,35,17,4,Low,-0.32,116,0,68.3
+TKT-10434,Medium,Network Issue,Connectivity,Phone,Infra Team,Hyderabad,High,High,L1 User,Night,Wednesday,1,0,2,1,0,0,4.81,6.98,6.92,2,38,32,16,High,0.01,149,3,44.37
+TKT-10435,Low,Software Issue,License Error,Monitoring,Network Team,Hyderabad,High,Low,L1 User,Evening,Thursday,8,0,2,0,1,3,2.21,3.54,8.09,0,9,15,24,Medium,0.13,176,0,25.38
+TKT-10436,Low,Hardware Issue,Desktop,Monitoring,Network Team,Chennai,High,Medium,L2 User,Morning,Wednesday,7,0,1,1,1,4,2.75,3.78,9.52,1,26,10,24,Medium,-0.07,227,3,34.49
+TKT-10437,Low,Printer Issue,Offline,Portal,Messaging Team,Chennai,High,Medium,L1 User,Morning,Wednesday,10,0,0,3,1,2,4.35,10.37,0.6,4,12,25,24,Medium,0.69,142,0,30.98
+TKT-10438,Medium,Access Issue,Role Access,Phone,Network Team,Delhi,Medium,High,L1 User,Night,Thursday,6,0,0,1,0,0,6.02,11.19,2.42,0,1,24,16,High,0.38,190,2,28.22
+TKT-10439,High,Application Outage,API,Monitoring,Desktop Team,Pune,High,High,L1 User,Evening,Thursday,8,0,0,0,1,2,4.86,5.93,20.6,0,18,25,8,Medium,0.27,132,1,73.44
+TKT-10440,Low,Software Issue,Installation,Email,DB Team,Bengaluru,Medium,Low,L1 User,Morning,Friday,3,0,0,2,1,5,4.38,5.5,12.57,1,1,17,24,High,-0.12,87,0,24.57
+TKT-10441,Medium,Database Incident,Deadlock,Chat,DB Team,Bengaluru,High,High,L1 User,Evening,Friday,1,0,0,1,1,1,2.99,4.8,17.16,2,44,26,16,Critical,0.57,165,1,64.51
+TKT-10442,Medium,Application Outage,Backend,Portal,Network Team,Bengaluru,Low,Medium,Manager,Morning,Wednesday,7,0,0,0,0,0,0.12,10.48,15.11,1,32,27,16,Medium,-0.18,86,3,32.6
+TKT-10443,Medium,VPN Issue,Authentication,Portal,Network Team,Pune,Medium,Medium,Manager,Morning,Thursday,12,0,1,1,1,0,3.4,4.74,4.26,0,40,31,16,High,0.48,209,0,22.92
+TKT-10444,Low,Hardware Issue,Desktop,Monitoring,Security Team,Bengaluru,Medium,Low,L1 User,Morning,Thursday,8,0,1,2,0,0,3.32,7.51,10.08,0,29,13,24,High,-0.04,234,1,29.9
+TKT-10445,Critical,Printer Issue,Driver,Email,App Support,Bengaluru,High,Medium,L1 User,Night,Tuesday,1,0,0,4,0,0,4.35,7.69,2.36,3,10,29,4,High,0.13,122,0,44.2
+TKT-10446,Medium,Server Incident,OS,Phone,Security Team,Pune,Medium,Medium,L1 User,Evening,Monday,2,0,0,0,1,4,4.4,3.34,13.69,2,1,19,16,High,0.28,131,0,34.7
+TKT-10447,Medium,Software Issue,License Error,Phone,Infra Team,Delhi,Low,Medium,L2 User,Evening,Wednesday,2,0,0,2,0,1,1.28,3.12,10.05,1,35,30,16,High,-0.3,152,0,24.25
+TKT-10448,High,Password Reset,Expired Password,Phone,Infra Team,Delhi,Medium,Medium,L1 User,Evening,Friday,4,0,0,0,1,1,5.28,6.37,0.6,0,47,33,8,Medium,0.42,193,1,12.88
+TKT-10449,High,Software Issue,App Crash,Portal,DB Team,Bengaluru,High,High,Manager,Morning,Saturday,7,1,0,0,1,5,2.95,9.26,6.03,2,33,37,8,Low,-0.37,143,0,43.71
+TKT-10450,High,Software Issue,License Error,Monitoring,IAM Team,Hyderabad,Low,High,L2 User,Evening,Sunday,9,1,2,4,1,0,1.44,5.57,6.24,2,61,35,8,Medium,-0.31,69,2,36.71
+TKT-10451,Medium,Security Incident,Phishing,Chat,Desktop Team,Delhi,High,Medium,L1 User,Evening,Friday,5,0,0,3,1,4,0.1,4.11,15.77,4,50,17,16,Medium,0.63,138,2,54.83
+TKT-10452,Critical,Email Issue,Outlook,Chat,DB Team,Hyderabad,High,High,VIP,Morning,Sunday,6,1,2,1,1,2,2.82,3.93,8.55,1,38,25,4,Critical,0.01,88,0,44.73
+TKT-10453,Medium,Printer Issue,Paper Jam,Portal,App Support,Chennai,Medium,Medium,L1 User,Evening,Sunday,2,1,0,4,0,0,6.68,10.89,2.58,0,1,10,16,Medium,0.02,129,2,30.71
+TKT-10454,Critical,Email Issue,Delivery,Email,IAM Team,Chennai,High,Medium,L2 User,Morning,Monday,10,0,0,3,1,4,4.46,2.64,5.27,1,30,27,4,Medium,0.04,113,1,33.86
+TKT-10455,Low,Server Incident,Memory,Monitoring,Infra Team,Hyderabad,High,Medium,L1 User,Night,Saturday,5,1,1,3,1,0,3.4,9.79,9.3,0,1,19,24,High,-0.01,144,0,40.63
+TKT-10456,Low,Database Incident,Deadlock,Portal,Desktop Team,Chennai,Medium,High,L2 User,Morning,Monday,4,0,2,0,1,2,0.22,4.72,16.74,0,30,26,24,Medium,0.05,258,0,40.64
+TKT-10457,Critical,Network Issue,Switch,Chat,Desktop Team,Bengaluru,Low,Low,Manager,Evening,Sunday,3,1,0,2,0,3,1.44,4.07,4.19,1,20,1,4,High,-0.33,183,0,22.29
+TKT-10458,Medium,Email Issue,Delivery,Chat,App Support,Delhi,High,Low,Manager,Morning,Tuesday,8,0,0,0,1,2,2.03,1.6,7.44,2,39,12,16,Medium,0.17,147,1,18.57
+TKT-10459,Critical,Application Outage,Frontend,Portal,IAM Team,Hyderabad,Low,Medium,Manager,Morning,Wednesday,2,0,0,4,1,1,5.35,6.8,12.88,0,56,31,4,High,-0.24,127,1,43.12
+TKT-10460,Low,Database Incident,Deadlock,Email,IAM Team,Chennai,Medium,Low,Manager,Morning,Monday,3,0,2,3,0,0,4.1,3.1,18.0,4,13,34,24,Low,0.04,29,1,39.13
+TKT-10461,High,Network Issue,Connectivity,Chat,Infra Team,Mumbai,High,Medium,L2 User,Night,Saturday,6,1,0,0,1,6,3.64,6.52,6.56,1,30,27,8,Low,-0.42,59,1,30.48
+TKT-10462,Low,Access Issue,MFA,Phone,IAM Team,Hyderabad,Low,Low,L2 User,Morning,Wednesday,2,0,0,1,1,0,2.63,8.04,3.17,0,48,17,24,Low,0.12,142,0,13.56
+TKT-10463,High,Email Issue,Delivery,Email,Desktop Team,Chennai,Low,Medium,L1 User,Evening,Tuesday,3,0,1,0,1,5,5.2,10.48,8.63,1,28,3,8,Low,0.07,132,1,21.58
+TKT-10464,Low,Password Reset,Expired Password,Chat,Network Team,Pune,Medium,Low,Manager,Morning,Saturday,6,1,0,0,0,3,6.16,4.8,3.56,3,16,26,24,Low,0.18,91,1,16.33
+TKT-10465,Medium,Network Issue,Latency,Email,App Support,Chennai,Low,High,L1 User,Morning,Thursday,1,0,0,0,0,2,2.55,2.88,14.74,0,19,38,16,Medium,0.59,221,0,25.97
+TKT-10466,Medium,Server Incident,OS,Monitoring,Messaging Team,Delhi,High,Medium,L2 User,Evening,Thursday,9,0,2,2,1,1,2.23,5.49,15.76,0,32,9,16,High,0.16,201,0,50.88
+TKT-10467,High,Access Issue,Role Access,Portal,IAM Team,Delhi,Low,Medium,Manager,Morning,Tuesday,7,0,1,0,1,7,4.42,6.54,2.63,1,55,27,8,Medium,0.7,150,0,20.28
+TKT-10468,Medium,Hardware Issue,Peripheral,Chat,App Support,Bengaluru,Low,Medium,L1 User,Morning,Wednesday,9,0,0,0,0,0,0.1,3.88,12.81,4,48,42,16,High,0.42,131,0,25.78
+TKT-10469,Low,Database Incident,Storage,Monitoring,Security Team,Hyderabad,High,Medium,L1 User,Morning,Tuesday,3,0,0,0,1,4,0.1,3.99,18.85,0,35,20,24,Medium,0.12,161,1,38.26
+TKT-10470,Medium,VPN Issue,Authentication,Portal,Desktop Team,Mumbai,Medium,Medium,L2 User,Night,Tuesday,11,0,0,4,1,2,2.22,6.79,12.44,1,14,10,16,Medium,-0.39,114,0,29.13
+TKT-10471,Critical,Software Issue,App Crash,Chat,Messaging Team,Mumbai,Medium,High,Manager,Evening,Sunday,10,1,1,0,0,2,0.1,4.77,4.28,3,29,20,4,High,-0.35,157,0,43.25
+TKT-10472,High,VPN Issue,Client Error,Portal,App Support,Pune,High,Medium,L1 User,Morning,Thursday,4,0,1,0,1,1,1.11,6.8,0.6,0,7,36,8,Low,-0.35,137,0,29.77
+TKT-10473,Medium,Application Outage,Backend,Portal,Infra Team,Mumbai,High,Medium,Manager,Evening,Wednesday,5,0,0,0,0,2,3.04,7.41,24.65,2,9,8,16,High,0.72,89,0,49.69
+TKT-10474,Critical,Access Issue,Account Locked,Email,Security Team,Mumbai,Low,Medium,L1 User,Morning,Wednesday,1,0,0,0,1,2,1.84,4.59,2.07,1,1,25,4,Medium,-0.63,143,2,21.1
+TKT-10475,Critical,Security Incident,Malware,Portal,Desktop Team,Mumbai,Medium,Low,VIP,Morning,Wednesday,5,0,0,0,0,0,1.93,4.83,24.28,0,32,26,4,High,-0.2,185,1,47.02
+TKT-10476,Medium,Hardware Issue,Peripheral,Monitoring,App Support,Delhi,Low,High,L1 User,Morning,Friday,11,0,0,1,1,5,2.04,4.33,11.55,3,24,12,16,High,0.29,218,3,34.39
+TKT-10477,High,Printer Issue,Driver,Email,Messaging Team,Chennai,Medium,Medium,L1 User,Evening,Friday,2,0,0,1,1,0,0.26,6.89,4.71,0,8,33,8,High,0.03,105,1,21.71
+TKT-10478,Critical,Application Outage,Frontend,Email,Network Team,Delhi,High,High,L1 User,Morning,Tuesday,2,0,2,1,1,1,2.65,3.53,19.53,0,44,24,4,Medium,-0.73,86,0,101.48
+TKT-10479,Low,Access Issue,MFA,Chat,Network Team,Hyderabad,Low,Low,Manager,Night,Thursday,3,0,0,0,0,4,0.79,8.74,0.6,2,40,18,24,Medium,-0.59,106,1,14.51
+TKT-10480,Low,Access Issue,Account Locked,Chat,Messaging Team,Bengaluru,Low,Medium,L2 User,Night,Tuesday,10,0,1,0,1,0,1.38,8.24,1.34,0,12,29,24,Medium,0.26,64,1,18.55
+TKT-10481,Medium,Software Issue,License Error,Monitoring,Messaging Team,Delhi,Medium,Low,L1 User,Morning,Sunday,10,1,1,1,1,3,0.65,8.74,8.6,1,36,23,16,Medium,-0.27,198,0,22.86
+TKT-10482,Medium,Printer Issue,Offline,Monitoring,Network Team,Chennai,High,High,L1 User,Morning,Wednesday,11,0,1,0,1,0,2.98,6.96,2.92,2,18,30,16,High,0.22,117,0,31.8
+TKT-10483,Medium,Access Issue,MFA,Portal,IAM Team,Mumbai,Medium,Low,L2 User,Morning,Sunday,8,1,0,2,1,1,0.1,3.79,11.27,0,13,14,16,Medium,0.01,105,0,17.43
+TKT-10484,Low,VPN Issue,Authentication,Monitoring,Infra Team,Pune,High,Medium,Manager,Night,Monday,2,0,1,0,1,1,1.67,10.58,5.57,1,37,21,24,Low,0.2,146,2,28.26
+TKT-10485,Medium,Database Incident,Connection,Monitoring,Messaging Team,Hyderabad,Medium,Medium,L1 User,Evening,Saturday,5,1,0,0,0,0,3.96,8.57,17.78,0,56,23,16,Medium,0.27,134,0,38.88
+TKT-10486,Medium,Application Outage,Backend,Email,IAM Team,Bengaluru,Medium,High,L2 User,Evening,Wednesday,7,0,0,1,0,1,3.25,9.36,16.96,2,42,16,16,High,0.48,209,0,47.81
+TKT-10487,Medium,VPN Issue,Client Error,Chat,DB Team,Hyderabad,Medium,Medium,L2 User,Evening,Friday,9,0,1,4,1,5,4.87,9.15,8.45,2,37,31,16,Medium,0.36,220,1,32.47
+TKT-10488,Medium,Access Issue,Role Access,Portal,Infra Team,Pune,Medium,Low,L1 User,Morning,Sunday,2,1,0,0,1,2,3.53,6.07,4.38,4,41,23,16,Medium,-0.25,280,1,20.07
+TKT-10489,Low,Software Issue,App Crash,Portal,App Support,Mumbai,Low,Low,L1 User,Morning,Saturday,11,1,0,1,1,5,9.97,9.08,12.63,0,12,33,24,Medium,-0.32,69,1,23.76
+TKT-10490,Medium,Server Incident,Memory,Email,Messaging Team,Mumbai,High,Low,L2 User,Night,Thursday,8,0,2,0,1,6,0.73,6.78,15.37,1,33,19,16,Low,-0.45,144,0,35.07
+TKT-10491,Medium,Email Issue,Mailbox Full,Portal,IAM Team,Chennai,Medium,Low,L2 User,Night,Monday,9,0,0,3,1,4,2.27,0.4,7.5,2,35,43,16,Medium,-0.91,82,1,20.86
+TKT-10492,Medium,Application Outage,Frontend,Phone,App Support,Bengaluru,Medium,Medium,Manager,Evening,Friday,11,0,0,3,1,2,0.64,3.31,15.62,0,3,19,16,High,-0.01,199,0,37.71
+TKT-10493,Medium,Security Incident,Endpoint Alert,Monitoring,DB Team,Mumbai,Low,High,Manager,Morning,Tuesday,8,0,0,1,0,0,0.21,5.69,13.37,2,17,26,16,Medium,0.3,219,2,44.25
+TKT-10494,Low,Access Issue,Role Access,Portal,IAM Team,Pune,Low,Medium,L2 User,Morning,Friday,11,0,0,0,0,0,1.0,3.51,5.98,4,26,9,24,Medium,0.12,167,0,15.1
+TKT-10495,High,Network Issue,Latency,Email,DB Team,Hyderabad,Medium,Medium,L1 User,Morning,Thursday,12,0,2,2,1,6,1.43,4.79,5.93,1,51,48,8,Critical,0.23,234,0,37.19
+TKT-10496,Low,Server Incident,CPU,Monitoring,Desktop Team,Hyderabad,Medium,Medium,L1 User,Evening,Friday,6,0,0,2,0,0,4.12,5.23,16.54,2,24,34,24,High,-0.18,109,0,34.27
+TKT-10497,Medium,VPN Issue,Authentication,Chat,Messaging Team,Pune,Medium,Medium,L1 User,Morning,Sunday,2,1,0,0,1,2,2.6,9.32,11.16,2,39,26,16,Medium,0.21,45,0,22.97
+TKT-10498,Low,Printer Issue,Paper Jam,Chat,Infra Team,Delhi,Medium,Low,L1 User,Night,Tuesday,12,0,0,3,1,0,1.33,4.61,6.87,1,31,8,24,High,0.1,280,0,20.57
+TKT-10499,Medium,Network Issue,Connectivity,Monitoring,Network Team,Chennai,Medium,Low,L1 User,Morning,Sunday,8,1,0,1,1,0,4.75,3.99,9.17,1,36,2,16,Low,0.06,121,0,16.8
